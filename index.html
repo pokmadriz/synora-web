@@ -3,413 +3,457 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Synora — Dirección creativa y producción visual para empresas</title>
-  <meta name="description" content="Dirección creativa y producción visual para marcas y agencias. Campañas, lanzamientos y sistemas visuales con IA, rodaje físico o formato híbrido.">
+  <title>Synora — Contenido a escala para empresas B2B</title>
+  <meta name="description" content="Producción de contenido visual a escala para empresas B2B: campañas, catálogo, vídeo y redes con IA y dirección creativa humana.">
   <link rel="canonical" href="https://synoramodels.com/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:site_name" content="Synora">
-  <meta property="og:title" content="Synora — Dirección creativa y producción visual para empresas">
-  <meta property="og:description" content="Deja que tu imagen hable por ti. Dirección creativa integral y producción visual para marcas y agencias.">
+  <meta property="og:title" content="Synora — Contenido a escala para empresas B2B">
+  <meta property="og:description" content="Un solo brief, todo el contenido que tu empresa necesita publicar.">
   <meta property="og:url" content="https://synoramodels.com/">
   <meta property="og:image" content="https://synoramodels.com/assets/img/hero-celia.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Synora — Dirección creativa y producción visual para empresas">
-  <meta name="twitter:description" content="Dirección creativa integral y producción visual para marcas y agencias.">
+  <meta name="twitter:title" content="Synora — Contenido a escala para empresas B2B">
+  <meta name="twitter:description" content="Producción de contenido visual a escala para empresas B2B con dirección creativa humana e IA.">
   <meta name="twitter:image" content="https://synoramodels.com/assets/img/hero-celia.jpg">
-  <meta name="theme-color" content="#0E0E0E">
+  <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#inicio" aria-label="Synora, inicio">
-        <img src="assets/img/logo-mark.png" alt="Símbolo de Synora" width="26" height="26">
-        <span>Synora</span>
-      </a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
-      <label class="nav-btn" for="nav-toggle" aria-label="Abrir menú"><i></i></label>
-      <nav class="nav" aria-label="Navegación principal">
-        <a href="#enfoque">Enfoque</a>
-        <a href="#trabajos">Trabajos</a>
-        <a href="#capacidades">Capacidades</a>
-        <a href="#proceso">Proceso</a>
-        <a class="btn btn-nav" href="#contacto">Solicitar reunión</a>
-      </nav>
-    </div>
+  <header>
+    <a class="brand" href="#inicio">
+      <img src="assets/img/logo-mark.png" alt="" width="26" height="26">
+      <span>Synora</span>
+    </a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav id="nav" aria-label="Navegación principal">
+      <a href="#escala">Escala</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a class="btn" href="#contacto">Solicitar reunión</a>
+    </nav>
   </header>
 
   <main id="inicio">
-    <section class="hero">
+    <section class="hero" aria-label="Presentación">
+      <div class="wall" aria-hidden="true">
+        <div class="col">
+          <div class="track" data-imgs="hero-celia,trabajo-sastreria,trabajo-reloj,trabajo-cromo"></div>
+        </div>
+        <div class="col">
+          <div class="track" data-imgs="trabajo-fragancia,trabajo-perfil,trabajo-audio,trabajo-joyeria"></div>
+        </div>
+        <div class="col">
+          <div class="track" data-imgs="trabajo-cromo,trabajo-celia,trabajo-valentina,trabajo-sastreria"></div>
+        </div>
+      </div>
+
       <div class="hero-copy">
-        <img class="destello" src="assets/img/destello-chrome.png" alt="" width="34" height="54">
-        <p class="kicker">Dirección creativa y producción visual para empresas</p>
-        <h1>Deja que tu imagen hable por ti</h1>
-        <p class="hero-lead">Synora diseña y produce campañas, lanzamientos y sistemas visuales para marcas y agencias. La dirección creativa define el criterio; la producción —con IA, rodaje físico o formato híbrido— se adapta a lo que pide cada idea.</p>
-        <div class="hero-actions">
+        <h1>Todo el contenido que tu empresa necesita publicar</h1>
+        <p>Producimos campañas, catálogo, vídeo y redes en volumen para empresas B2B. IA para escalar y dirección creativa humana para que cada pieza siga pareciendo tu marca.</p>
+        <div class="actions">
           <a class="btn" href="#contacto">Solicitar reunión</a>
-          <a class="btn btn-ghost" href="#trabajos">Ver trabajos</a>
-        </div>
-        <div class="hero-meta">
-          <div>
-            <b>Dirección integral</b>
-            <span>IA, rodaje físico o híbrido</span>
-          </div>
-          <div>
-            <b>Para empresas</b>
-            <span>Marcas y agencias</span>
-          </div>
-          <div>
-            <b>Transparencia</b>
-            <span>Creaciones de IA declaradas</span>
-          </div>
+          <a class="btn ghost" href="#trabajos">Ver trabajos</a>
         </div>
       </div>
-      <div class="hero-visual">
-        <img src="assets/img/hero-celia.jpg" alt="Retrato editorial en blanco y negro de Celia Bianchi, modelo ficticio de Synora creado con IA">
-        <span class="ai-pill">Creación con IA</span>
-      </div>
+
+      <span class="ai-note">Imágenes creadas con IA</span>
+      <button id="pause" type="button" aria-pressed="false">Pausar fondo</button>
     </section>
 
-    <section class="approach" id="enfoque">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="kicker">Enfoque</p>
-            <h2>La dirección creativa es el núcleo. La tecnología la escala.</h2>
-          </div>
-          <p>No vendemos imágenes sueltas ni plantillas automáticas. Planteamos cada proyecto desde la estrategia visual de la marca y elegimos el medio de producción que mejor resuelve el lanzamiento.</p>
-        </div>
-        <div class="pillars">
-          <article class="pillar">
-            <span class="num">01</span>
-            <h3>Criterio humano al frente</h3>
-            <p>Cada campaña parte de una dirección de arte definida por Álvaro Martín (POK): composición, luz, tono y coherencia comercial alineados con el posicionamiento real de tu empresa.</p>
-          </article>
-          <article class="pillar">
-            <span class="num">02</span>
-            <h3>Producción sin fricción</h3>
-            <p>Combinamos generación con IA, producción física o procesos híbridos según el objetivo. La IA comprime tiempos y multiplica variantes sin sacrificar acabado editorial.</p>
-          </article>
-          <article class="pillar">
-            <span class="num">03</span>
-            <h3>Sistemas que escalan</h3>
-            <p>Entregamos universos visuales consistentes pensados para convivir en web, campañas digitales, catálogo, presentaciones corporativas y prensa.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+    <div class="formats" aria-label="Formatos de producción">
+      <span>Campañas</span>
+      <span>Catálogo</span>
+      <span>Vídeo vertical</span>
+      <span>Redes sociales</span>
+      <span>Anuncios</span>
+      <span>Presentaciones</span>
+    </div>
 
-    <section class="works" id="trabajos">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="kicker">Trabajos</p>
-            <h2>Dirección de arte, producto y campañas</h2>
-          </div>
-          <p>Selección de campañas, producto y retratos editoriales bajo dirección creativa propia. Todas las piezas de esta galería han sido generadas con IA usando modelos ficticios declarados: Celia Bianchi, Mattia Ricci y Valentina Mendoza.</p>
-        </div>
-        <div class="work-grid">
-          <figure class="shot span-7">
-            <img src="assets/img/trabajo-joyeria.jpg" alt="Campaña editorial de producto con Valentina Mendoza, creación generada con IA" loading="lazy">
-            <figcaption>Producto y detalle · Valentina Mendoza<span>Creación con IA</span></figcaption>
-          </figure>
-          <figure class="shot span-5">
-            <img class="pos-low" src="assets/img/trabajo-reloj.jpg" alt="Dirección de arte de relojería sobre escultura de mármol negro, creación generada con IA" loading="lazy">
-            <figcaption>Dirección de arte · Relojería y mármol<span>Creación con IA</span></figcaption>
-          </figure>
-          <figure class="shot span-4">
-            <img src="assets/img/trabajo-celia.jpg" alt="Retrato editorial de Celia Bianchi, creación generada con IA" loading="lazy">
-            <figcaption>Retrato editorial · Celia Bianchi<span>Creación con IA</span></figcaption>
-          </figure>
-          <figure class="shot span-4">
-            <img src="assets/img/trabajo-mattia.jpg" alt="Retrato editorial de Mattia Ricci, creación generada con IA" loading="lazy">
-            <figcaption>Retrato editorial · Mattia Ricci<span>Creación con IA</span></figcaption>
-          </figure>
-          <figure class="shot span-4">
-            <img src="assets/img/trabajo-cromo.jpg" alt="Pieza escultórica en cromo líquido sobre fondo oscuro, creación generada con IA" loading="lazy">
-            <figcaption>Identidad visual · Cromo líquido<span>Creación con IA</span></figcaption>
-          </figure>
-          <figure class="shot span-8">
-            <img class="pos-low" src="assets/img/trabajo-fragancia.jpg" alt="Campaña editorial de fragancia con modelo ficticio de Synora, creación generada con IA" loading="lazy">
-            <figcaption>Campaña de lanzamiento · Fragancia<span>Creación con IA</span></figcaption>
-          </figure>
-          <figure class="shot span-4">
-            <img src="assets/img/trabajo-perfil.jpg" alt="Retrato de perfil en clave baja de Celia Bianchi, creación generada con IA" loading="lazy">
-            <figcaption>Estudio en clave baja · Celia Bianchi<span>Creación con IA</span></figcaption>
-          </figure>
-        </div>
-
-        <div class="portfolio-bridge">
-          <div>
-            <p class="kicker">Trayectoria creativa</p>
-            <h3>Producción física, identidad y campañas reales</h3>
-            <p>Además de la producción generativa de Synora, el estudio nace de la dirección creativa de Álvaro Martín (POK), con experiencia en construcción de marca propia (OUTTLAW®, dirección integral y campañas editoriales en Madrid) y diseño de campañas multicanal.</p>
-          </div>
-          <a class="btn btn-ghost" href="https://pokmadriz.github.io/" target="_blank" rel="noopener noreferrer">Explorar portfolio completo</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="services" id="capacidades">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="kicker">Capacidades</p>
-            <h2>Qué construimos para tu marca</h2>
-          </div>
-          <p>Cada proyecto se diseña a medida tras una conversación inicial. No trabajamos con paquetes rígidos ni soluciones en serie: definimos el alcance real y presentamos la propuesta por escrito al cierre de la reunión.</p>
-        </div>
-        <div class="cap-list">
-          <article class="cap">
-            <div class="num">01</div>
-            <div>
-              <h3>Dirección creativa y lanzamientos</h3>
-              <p>Concepto, territorio estético, dirección de arte y activos clave para presentar colecciones, nuevos productos o reposicionamientos de marca.</p>
-            </div>
-            <div class="cap-tag">Estrategia · Campaña</div>
-          </article>
-          <article class="cap">
-            <div class="num">02</div>
-            <div>
-              <h3>Modelos y universos de marca con IA</h3>
-              <p>Desarrollo de perfiles ficticios consistentes y sistemas visuales privados fieles al ADN de tu empresa, siempre identificados de forma transparente como creación de IA.</p>
-            </div>
-            <div class="cap-tag">Consistencia · Exclusividad</div>
-          </article>
-          <article class="cap">
-            <div class="num">03</div>
-            <div>
-              <h3>Catálogo editorial y visual de producto</h3>
-              <p>Fotografía de producto, bodegones de alto impacto y escenas en uso preparadas para tienda online, presentaciones comerciales y medios.</p>
-            </div>
-            <div class="cap-tag">Producto · Ecommerce</div>
-          </article>
-          <article class="cap">
-            <div class="num">04</div>
-            <div>
-              <h3>Piezas de vídeo y movimiento</h3>
-              <p>Clips verticales y horizontales para lanzamientos, redes y soportes digitales, combinando generación con IA y rodaje cuando la narrativa lo requiere.</p>
-            </div>
-            <div class="cap-tag">Motion · Digital</div>
-          </article>
-          <article class="cap">
-            <div class="num">05</div>
-            <div>
-              <h3>Unidad de producción para agencias</h3>
-              <p>Soporte externo de dirección de arte y producción ágil para agencias y productoras que necesitan velocidad de ejecución con estándar editorial.</p>
-            </div>
-            <div class="cap-tag">Partner B2B</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="how" id="proceso">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="kicker">Proceso</p>
-            <h2>Cómo trabajamos</h2>
-          </div>
-          <p>Trabajamos con un número limitado de empresas de forma simultánea para mantener control directo sobre cada entrega. Sin intermediarios ni procesos innecesarios.</p>
-        </div>
-        <div class="steps">
-          <article class="step">
-            <span class="num">01</span>
-            <h3>Contexto</h3>
-            <p>Nos envías un resumen breve de la marca, el objetivo visual y los plazos previstos.</p>
-          </article>
-          <article class="step">
-            <span class="num">02</span>
-            <h3>Reunión</h3>
-            <p>Conversación directa de 15–30 minutos para valorar encaje, enfoque creativo y medio de producción.</p>
-          </article>
-          <article class="step">
-            <span class="num">03</span>
-            <h3>Propuesta</h3>
-            <p>Tras la reunión recibes por escrito el alcance, calendario, entregables y presupuesto a medida.</p>
-          </article>
-          <article class="step">
-            <span class="num">04</span>
-            <h3>Producción</h3>
-            <p>Dirección creativa continua, rondas de revisión pactadas y archivos finales listos para publicar.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="standards" aria-labelledby="standards-title">
-      <div class="wrap standards-inner">
+    <section id="escala">
+      <div class="head" data-reveal>
         <div>
-          <p class="kicker">Criterio y transparencia</p>
-          <h2 id="standards-title">Rigor estético y declaración explícita de IA</h2>
+          <span class="eyebrow">Producción a escala</span>
+          <h2>Un brief. Muchas piezas.</h2>
         </div>
-        <ul class="standards-list">
-          <li><strong>Identificación clara</strong>Todo modelo o escena generada con IA se declara de forma expresa y se entrega preparada para cumplir la etiqueta nativa de cada plataforma.</li>
-          <li><strong>Sin suplantación</strong>Los perfiles de Synora son personajes ficticios. Nunca utilizamos rostros de personas reales sin cesión ni logotipos de terceros sin autorización.</li>
-          <li><strong>Selección mutua</strong>Evaluamos cada proyecto antes de aceptarlo para asegurar que nuestra dirección visual aporta una diferencia real a la empresa.</li>
+        <p>Creamos una imagen maestra y la convertimos en todos los formatos de tu plan de contenidos, con la misma luz, el mismo tono y la misma marca.</p>
+      </div>
+      <div class="studio" data-reveal style="--d: 90ms">
+        <div>
+          <div class="tabs" role="group" aria-label="Elige un formato">
+            <button type="button" data-r="0.8" data-label="4:5 · Publicación" aria-pressed="true">Publicación <span>4:5</span></button>
+            <button type="button" data-r="0.5625" data-label="9:16 · Historia y reel" aria-pressed="false">Historia y reel <span>9:16</span></button>
+            <button type="button" data-r="1" data-label="1:1 · Catálogo" aria-pressed="false">Catálogo <span>1:1</span></button>
+            <button type="button" data-r="1.7778" data-label="16:9 · Presentación" aria-pressed="false">Presentación <span>16:9</span></button>
+            <button type="button" data-r="1.91" data-label="1,91:1 · Anuncio" aria-pressed="false">Anuncio <span>1,91:1</span></button>
+          </div>
+          <p class="studio-note">Toca un formato para ver cómo se adapta el encuadre. En producción, cada versión se compone y revisa una a una.</p>
+        </div>
+        <div class="stage">
+          <span class="stage-badge" id="stage-badge">4:5 · Publicación</span>
+          <div class="frame">
+            <img src="assets/img/trabajo-joyeria.jpg" alt="Campaña editorial con Valentina Mendoza, modelo ficticia generada con IA">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="trabajos" class="section-bordered">
+      <div class="head" data-reveal>
+        <div>
+          <span class="eyebrow">Selección visual</span>
+          <h2>Trabajos con acabado editorial</h2>
+        </div>
+        <p>Dirección de arte propia. Todas las piezas están generadas con IA y los modelos son personajes ficticios.</p>
+      </div>
+      <div class="grid">
+        <figure class="big pos-top" data-reveal>
+          <img loading="lazy" src="assets/img/trabajo-sastreria.jpg" alt="Escena editorial de sastrería en arquitectura oscura con Mattia Ricci, modelo ficticio generado con IA">
+          <figcaption>Editorial y sastrería<small>Mattia Ricci · creación con IA</small></figcaption>
+        </figure>
+        <figure class="pos-mid" data-reveal style="--d: 80ms">
+          <img loading="lazy" src="assets/img/trabajo-audio.jpg" alt="Bodegón macro de auricular negro mate y detalle cromado sobre piedra oscura">
+          <figcaption>Producto y detalle macro<small>Tecnología · creación con IA</small></figcaption>
+        </figure>
+        <figure data-reveal style="--d: 140ms">
+          <img loading="lazy" src="assets/img/trabajo-reloj.jpg" alt="Reloj minimalista sobre mano de piedra oscura">
+          <figcaption>Relojería y piedra<small>Creación con IA</small></figcaption>
+        </figure>
+        <figure class="wide pos-mid" data-reveal>
+          <img loading="lazy" src="assets/img/trabajo-cosmetica.jpg" alt="Campaña horizontal de cosmética en vidrio ahumado y aluminio negro sobre basalto">
+          <figcaption>Campaña de cosmética<small>Bodegón editorial · creación con IA</small></figcaption>
+        </figure>
+        <figure class="pos-top" data-reveal style="--d: 80ms">
+          <img loading="lazy" src="assets/img/trabajo-celia.jpg" alt="Retrato editorial de Celia Bianchi, modelo ficticia generada con IA">
+          <figcaption>Retrato editorial<small>Celia Bianchi · creación con IA</small></figcaption>
+        </figure>
+        <figure class="tall-3" data-reveal>
+          <img loading="lazy" src="assets/img/trabajo-fragancia.jpg" alt="Campaña de lanzamiento de fragancia con frasco monumental">
+          <figcaption>Lanzamiento de fragancia<small>Creación con IA</small></figcaption>
+        </figure>
+        <figure class="tall-3" data-reveal style="--d: 80ms">
+          <img loading="lazy" src="assets/img/trabajo-joyeria.jpg" alt="Campaña de joyería entre cristales con Valentina Mendoza">
+          <figcaption>Joyería y reflejo<small>Valentina Mendoza · creación con IA</small></figcaption>
+        </figure>
+        <figure class="tall-3" data-reveal style="--d: 160ms">
+          <img loading="lazy" src="assets/img/trabajo-cromo.jpg" alt="Escultura fluida de cromo líquido sobre negro puro">
+          <figcaption>Identidad visual<small>Creación con IA</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section-bordered">
+      <div class="head" data-reveal>
+        <div>
+          <span class="eyebrow">Empresas y proyectos</span>
+          <h2>Marcas que ya trabajan con nuestra dirección</h2>
+        </div>
+        <p>Proyectos activos bajo dirección creativa de Álvaro Martín. Seleccionamos pocas marcas a la vez para cuidar cada entrega.</p>
+      </div>
+      <div class="partners-grid">
+        <article class="partner" data-reveal>
+          <div class="partner-mark">
+            <img loading="lazy" src="assets/img/logo-outtlaw.png" alt="Logotipo de OUTTLAW">
+          </div>
+          <div class="partner-meta">
+            <strong>OUTTLAW®</strong>
+            <span>Moda · Dirección creativa y campañas</span>
+          </div>
+        </article>
+        <article class="partner" data-reveal style="--d: 90ms">
+          <div class="partner-mark">
+            <img loading="lazy" src="assets/img/logo-madcine.png" alt="Logotipo de MadCine Plus">
+          </div>
+          <div class="partner-meta">
+            <strong>MadCine Plus</strong>
+            <span>Audiovisual · Identidad y piezas digitales</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicios" class="section-bordered">
+      <div class="head" data-reveal>
+        <div>
+          <span class="eyebrow">Capacidades</span>
+          <h2>Qué producimos para tu empresa</h2>
+        </div>
+        <p>Definimos volumen, formatos y calendario contigo, y lo recibes por escrito antes de empezar.</p>
+      </div>
+      <div class="row" data-reveal>
+        <h3>Contenido mensual para redes</h3>
+        <p>Un ritmo continuo de imágenes y piezas verticales, planificado para que tu empresa no se quede sin qué publicar.</p>
+        <ul>
+          <li>Publicaciones</li>
+          <li>Historias</li>
+          <li>Calendario</li>
+        </ul>
+      </div>
+      <div class="row" data-reveal>
+        <h3>Catálogo y producto</h3>
+        <p>Fotografía de producto, bodegones y escenas de uso listas para tienda online y equipo comercial.</p>
+        <ul>
+          <li>Ecommerce</li>
+          <li>Fichas</li>
+          <li>Dosieres</li>
+        </ul>
+      </div>
+      <div class="row" data-reveal>
+        <h3>Campañas y lanzamientos</h3>
+        <p>Concepto, dirección de arte y activos para presentar un producto, una colección o un reposicionamiento.</p>
+        <ul>
+          <li>Concepto</li>
+          <li>Anuncios</li>
+          <li>Variantes para test</li>
+        </ul>
+      </div>
+      <div class="row" data-reveal>
+        <h3>Vídeo y movimiento</h3>
+        <p>Clips verticales y horizontales con IA, rodaje físico o formato híbrido, según lo que pida la idea.</p>
+        <ul>
+          <li>Reels</li>
+          <li>Anuncios en vídeo</li>
+          <li>Web</li>
+        </ul>
+      </div>
+      <div class="row" data-reveal>
+        <h3>Modelos de marca con IA</h3>
+        <p>Perfiles ficticios y consistentes, creados para tu empresa e identificados siempre como IA.</p>
+        <ul>
+          <li>Casting virtual</li>
+          <li>Universo visual</li>
+        </ul>
+      </div>
+      <div class="row" data-reveal>
+        <h3>Producción para agencias</h3>
+        <p>Un equipo externo de dirección de arte y producción cuando tu agencia necesita más capacidad.</p>
+        <ul>
+          <li>Partner B2B</li>
         </ul>
       </div>
     </section>
 
-    <section class="contact" id="contacto">
-      <div class="wrap contact-grid">
+    <section id="proceso" class="section-bordered">
+      <div class="head" data-reveal>
         <div>
-          <p class="kicker">Contacto</p>
-          <h2>Hablemos de tu próximo proyecto</h2>
-          <p class="intro">Cuéntanos qué quieres lanzar o renovar. Revisamos cada solicitud personalmente y respondemos en 24–48 horas laborables para coordinar una reunión si existe encaje.</p>
-          <ul class="aside-list">
-            <li>
-              <strong>Correo directo</strong>
-              <a href="mailto:hello@synoramodels.com?subject=Solicitud%20de%20reuni%C3%B3n%20B2B%20%E2%80%94%20Synora">hello@synoramodels.com</a>
-            </li>
-            <li>
-              <strong>Dirección creativa</strong>
-              <a href="https://www.linkedin.com/in/alvaromartinpok/" target="_blank" rel="noopener noreferrer">Álvaro Martín (POK) en LinkedIn</a>
-            </li>
-            <li>
-              <strong>Portfolio personal</strong>
-              <a href="https://pokmadriz.github.io/" target="_blank" rel="noopener noreferrer">pokmadriz.github.io</a>
-            </li>
-            <li>
-              <strong>Escaparate editorial</strong>
-              <a href="https://www.instagram.com/synoramodels/" target="_blank" rel="noopener noreferrer">Instagram @synoramodels</a>
-            </li>
-          </ul>
+          <span class="eyebrow">Metodología</span>
+          <h2>De tu brief a tus archivos</h2>
         </div>
-
-        <form id="brief-form" class="brief-form" novalidate>
-          <label class="field">
-            <span>Empresa o agencia</span>
-            <input type="text" name="empresa" required autocomplete="organization" placeholder="Nombre de tu empresa">
-          </label>
-          <label class="field">
-            <span>Nombre y cargo</span>
-            <input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre">
-          </label>
-          <label class="field">
-            <span>Web o LinkedIn</span>
-            <input type="text" name="web" required placeholder="https://tuempresa.com">
-          </label>
-          <label class="field">
-            <span>Tipo de proyecto</span>
-            <select name="tipo">
-              <option value="Campaña de lanzamiento">Campaña de lanzamiento</option>
-              <option value="Modelo y universo de marca con IA">Modelo y universo de marca con IA</option>
-              <option value="Catálogo y visual de producto">Catálogo y visual de producto</option>
-              <option value="Producción externa para agencia">Producción externa para agencia</option>
-              <option value="Dirección creativa integral">Dirección creativa integral</option>
-            </select>
-          </label>
-          <label class="field full">
-            <span>Contexto del proyecto y plazos</span>
-            <textarea name="mensaje" rows="4" required placeholder="Qué producto o campaña queréis impulsar, en qué canales y para qué fecha aproximada."></textarea>
-          </label>
-          <div class="form-actions">
-            <div class="form-buttons">
-              <button class="btn btn-wide" type="submit">Preparar solicitud por correo</button>
-              <button class="btn btn-ghost" type="button" id="copy-email">Copiar correo</button>
-            </div>
-            <p class="form-note">Al pulsar se abrirá tu cliente de correo con el brief ya estructurado dirigido a <a href="mailto:hello@synoramodels.com?subject=Solicitud%20de%20reuni%C3%B3n%20B2B%20%E2%80%94%20Synora">hello@synoramodels.com</a>.</p>
-            <p class="form-status" id="form-status" hidden role="status" aria-live="polite"></p>
-          </div>
-        </form>
+        <p>Trato directo, sin intermediarios. Trabajamos con pocas empresas a la vez para controlar cada entrega.</p>
       </div>
+      <ol class="steps">
+        <li data-reveal>
+          <h3>Nos cuentas</h3>
+          <p>La marca, el objetivo, los canales y las fechas.</p>
+        </li>
+        <li data-reveal style="--d: 80ms">
+          <h3>Nos reunimos</h3>
+          <p>Entre 15 y 30 minutos para ver encaje y enfoque.</p>
+        </li>
+        <li data-reveal style="--d: 160ms">
+          <h3>Recibes la propuesta</h3>
+          <p>Alcance, calendario, entregables y presupuesto por escrito.</p>
+        </li>
+        <li data-reveal style="--d: 240ms">
+          <h3>Producimos</h3>
+          <p>Con rondas de revisión pactadas y archivos listos para publicar.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="trust section-bordered">
+      <div data-reveal>
+        <span class="eyebrow">Transparencia</span>
+        <h2>IA declarada, sin suplantar a nadie</h2>
+      </div>
+      <div data-reveal style="--d: 90ms">
+        <details open>
+          <summary>¿Se indica que el contenido es IA?</summary>
+          <p>Sí. Todo modelo o escena generada con IA se declara y se entrega preparada para la etiqueta nativa de cada plataforma.</p>
+        </details>
+        <details>
+          <summary>¿Usáis rostros de personas reales?</summary>
+          <p>No sin cesión. Los modelos de Synora son personajes ficticios y no usamos logotipos de terceros sin autorización.</p>
+        </details>
+        <details>
+          <summary>¿Hay paquetes cerrados?</summary>
+          <p>No. Ajustamos el volumen y los formatos a tu empresa y elaboramos una propuesta a medida tras la reunión.</p>
+        </details>
+        <details>
+          <summary>¿Quién dirige el trabajo?</summary>
+          <p>Álvaro Martín (POK), director creativo. Define composición, luz, tono y coherencia de cada proyecto.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact section-bordered" id="contacto">
+      <div class="contact-copy" data-reveal>
+        <span class="eyebrow">Contacto</span>
+        <h2>Pongamos tu contenido en marcha</h2>
+        <p>Cuéntanos qué necesitas publicar. Respondemos en 24–48 horas laborables.</p>
+        <a class="mail" href="mailto:hello@synoramodels.com">hello@synoramodels.com</a>
+        <div class="contact-links">
+          <a href="https://www.instagram.com/synoramodels/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.linkedin.com/in/alvaromartinpok/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://pokmadriz.github.io/" target="_blank" rel="noopener">Portfolio de POK</a>
+        </div>
+      </div>
+
+      <form id="brief" data-reveal style="--d: 90ms">
+        <label>
+          Empresa
+          <input name="empresa" required autocomplete="organization" placeholder="Nombre de tu empresa">
+        </label>
+        <label>
+          Nombre y cargo
+          <input name="nombre" required autocomplete="name" placeholder="Tu nombre y rol">
+        </label>
+        <label>
+          Web o LinkedIn
+          <input name="web" required placeholder="https://">
+        </label>
+        <label>
+          Qué necesitas
+          <select name="tipo">
+            <option>Contenido mensual para redes</option>
+            <option>Catálogo y producto</option>
+            <option>Campaña o lanzamiento</option>
+            <option>Vídeo</option>
+            <option>Modelo de marca con IA</option>
+            <option>Producción para agencia</option>
+          </select>
+        </label>
+        <label class="full">
+          Proyecto y plazos
+          <textarea name="mensaje" rows="3" required placeholder="Cuéntanos canales, volumen aproximado y fechas objetivo."></textarea>
+        </label>
+        <div class="full actions">
+          <button class="btn" type="submit">Preparar correo</button>
+          <button class="btn ghost" type="button" id="copy">Copiar dirección</button>
+        </div>
+        <p class="full" id="status" role="status">Se abrirá tu correo con el mensaje ya escrito.</p>
+      </form>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div>
-        <div class="footer-brand">
-          <img src="assets/img/logo-mark.png" alt="Símbolo de Synora" width="22" height="22">
-          <span>Synora</span>
-        </div>
-        <p class="legal">Dirección creativa y producción visual para empresas. Las imágenes y modelos editoriales mostrados en esta web son creaciones generadas con IA, no personas reales. Madrid, España.</p>
-      </div>
-      <div class="footer-links">
-        <span>Enlaces</span>
-        <a href="mailto:hello@synoramodels.com">hello@synoramodels.com</a>
-        <a href="https://www.linkedin.com/in/alvaromartinpok/" target="_blank" rel="noopener noreferrer">LinkedIn · Álvaro Martín</a>
-        <a href="https://pokmadriz.github.io/" target="_blank" rel="noopener noreferrer">Portfolio · pokmadriz.github.io</a>
-        <a href="https://www.instagram.com/synoramodels/" target="_blank" rel="noopener noreferrer">Instagram · @synoramodels</a>
-      </div>
+  <footer>
+    <div class="giant" aria-hidden="true" data-reveal>Synora</div>
+    <div class="legal">
+      <p>Dirección creativa y producción de contenido para empresas. Madrid. Las imágenes y modelos de esta web son creaciones generadas con IA, no personas reales.</p>
+      <a href="#inicio">Volver arriba</a>
     </div>
   </footer>
 
   <script>
-    (function () {
-      var form = document.getElementById("brief-form");
-      var status = document.getElementById("form-status");
-      var copyBtn = document.getElementById("copy-email");
-      var navToggle = document.getElementById("nav-toggle");
-      var navLinks = document.querySelectorAll(".nav a");
+    (() => {
+      // 1. Build seamless looping hero columns
+      document.querySelectorAll('.track').forEach((track) => {
+        const list = track.dataset.imgs.split(',');
+        track.innerHTML = [...list, ...list]
+          .map((name) => '<img src="assets/img/' + name + '.jpg" alt="" decoding="async">')
+          .join('');
+      });
 
-      navLinks.forEach(function (link) {
-        link.addEventListener("click", function () {
-          if (navToggle) navToggle.checked = false;
+      const $ = (sel) => document.querySelector(sel);
+      const header = $('header');
+      const menuBtn = $('#menu');
+
+      // 2. Sticky header blur
+      const onScroll = () => header.classList.toggle('solid', window.scrollY > 28);
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // 3. Mobile menu
+      const setMenu = (open) => {
+        header.classList.toggle('open', open);
+        menuBtn.setAttribute('aria-expanded', String(open));
+        menuBtn.textContent = open ? 'Cerrar' : 'Menú';
+      };
+      menuBtn.addEventListener('click', () => setMenu(!header.classList.contains('open')));
+      document.querySelectorAll('nav a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+
+      // 4. Pause / resume hero wall
+      const pauseBtn = $('#pause');
+      const wall = $('.wall');
+      pauseBtn.addEventListener('click', () => {
+        const paused = wall.classList.toggle('paused');
+        pauseBtn.textContent = paused ? 'Reanudar fondo' : 'Pausar fondo';
+        pauseBtn.setAttribute('aria-pressed', String(paused));
+      });
+
+      // 5. Interactive format studio
+      const tabs = document.querySelectorAll('.tabs button');
+      const frame = $('.frame');
+      const stageBadge = $('#stage-badge');
+      tabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          tabs.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          frame.style.setProperty('--r', btn.dataset.r);
+          if (stageBadge && btn.dataset.label) {
+            stageBadge.textContent = btn.dataset.label;
+          }
         });
       });
 
-      function showStatus(msg) {
-        status.hidden = false;
-        status.classList.add("is-on");
-        status.textContent = msg;
-      }
-
-      if (form) {
-        form.addEventListener("submit", function (event) {
-          event.preventDefault();
-          var empresa = form.empresa.value.trim();
-          var nombre = form.nombre.value.trim();
-          var web = form.web.value.trim();
-          var tipo = form.tipo.value;
-          var mensaje = form.mensaje.value.trim();
-
-          if (!empresa || !nombre || !web || !mensaje) {
-            showStatus("Completa empresa, nombre, web y un breve contexto para preparar el correo.");
-            return;
-          }
-
-          var subject = "Solicitud de reunión B2B — " + empresa;
-          var bodyLines = [
-            "Hola equipo de Synora,",
-            "",
-            "Empresa / Agencia: " + empresa,
-            "Nombre y cargo: " + nombre,
-            "Web / LinkedIn: " + web,
-            "Tipo de proyecto: " + tipo,
-            "",
-            "Contexto y plazos:",
-            mensaje,
-            "",
-            "Quedo a la espera para coordinar una reunión."
-          ];
-          var mailto = "mailto:hello@synoramodels.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(bodyLines.join("\n"));
-          showStatus("Abriendo tu cliente de correo con el brief listo para enviar a hello@synoramodels.com.");
-          window.location.href = mailto;
-        });
-      }
-
-      if (copyBtn) {
-        copyBtn.addEventListener("click", function () {
-          var email = "hello@synoramodels.com";
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(email).then(function () {
-              showStatus("Correo copiado: hello@synoramodels.com");
-            }).catch(function () {
-              showStatus("Correo directo: hello@synoramodels.com");
+      // 6. Scroll reveals
+      const revealEls = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                io.unobserve(entry.target);
+              }
             });
-          } else {
-            showStatus("Correo directo: hello@synoramodels.com");
-          }
-        });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+        );
+        revealEls.forEach((el) => io.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
       }
+
+      // 7. Static mailto brief composer & clipboard copy
+      const form = $('#brief');
+      const status = $('#status');
+      const mail = 'hello@synoramodels.com';
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const d = new FormData(form);
+        const body =
+          'Hola equipo de Synora,\n\n' +
+          'Empresa: ' + d.get('empresa') + '\n' +
+          'Nombre y cargo: ' + d.get('nombre') + '\n' +
+          'Web o LinkedIn: ' + d.get('web') + '\n' +
+          'Necesito: ' + d.get('tipo') + '\n\n' +
+          'Proyecto y plazos:\n' + d.get('mensaje');
+        status.textContent = 'Abriendo tu correo. Si no se abre, escríbenos a ' + mail;
+        window.location.href =
+          'mailto:' +
+          mail +
+          '?subject=' +
+          encodeURIComponent('Solicitud de reunión — ' + d.get('empresa')) +
+          '&body=' +
+          encodeURIComponent(body);
+      });
+
+      $('#copy').addEventListener('click', () => {
+        const fallback = () => {
+          status.textContent = 'Nuestro correo es ' + mail;
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(mail).then(() => {
+            status.textContent = 'Dirección copiada: ' + mail;
+          }, fallback);
+        } else {
+          fallback();
+        }
+      });
     })();
   </script>
 </body>
