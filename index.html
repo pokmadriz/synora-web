@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Synora — Dirección creativa y producción visual con IA para empresas B2B</title>
-  <meta name="description" content="Agencia de dirección creativa y producción visual con IA para empresas B2B en Madrid. Campañas editoriales, catálogo, vídeo y modelos virtuales declarados con IA.">
+  <meta name="description" content="Agencia de dirección creativa y producción visual con IA para empresas B2B en Madrid. Campañas, catálogo, vídeo y modelos virtuales para marcas de producto físico y servicio digital.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://synoramodels.com/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Synora">
   <meta property="og:title" content="Synora — Dirección creativa y producción visual con IA para empresas B2B">
-  <meta property="og:description" content="Campañas, catálogo y contenido mensual a escala. Tecnología para producir rápido y dirección creativa humana para cuidar tu marca.">
+  <meta property="og:description" content="Campañas, catálogo y vídeo a escala para empresas de producto físico o servicio digital. Producción con IA y dirección creativa humana.">
   <meta property="og:url" content="https://synoramodels.com/">
   <meta property="og:image" content="https://synoramodels.com/assets/img/hero-celia.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -65,7 +65,7 @@
         },
         "serviceType": [
           "Producción visual con IA para empresas",
-          "Dirección creativa B2B",
+          "Dirección creativa B2B multisectorial",
           "Campañas editoriales y catálogo de producto",
           "Modelos virtuales de marca declarados con IA"
         ],
@@ -80,21 +80,76 @@
 <body>
   <div id="scroll-progress" aria-hidden="true"></div>
 
-  <header>
+  <header id="site-header">
     <a class="brand" href="#inicio">
-      <img src="assets/img/logo-mark.png" alt="Isotipo de Synora" width="26" height="26">
+      <img src="assets/img/logo-mark.png" alt="Isotipo de Synora" width="24" height="24">
       <span>Synora</span>
     </a>
-    <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
-    <nav id="nav" aria-label="Navegación principal">
-      <a href="#estudio">Estudio</a>
-      <a href="#trabajos">Trabajos</a>
-      <a href="#proyectos">Proyectos</a>
-      <a href="#servicios">Servicios</a>
-      <a href="#proceso">Proceso</a>
-      <a class="btn" href="#contacto">Solicitar reunión</a>
-    </nav>
+    <div class="header-actions">
+      <a class="btn header-cta" href="#contacto">Solicitar reunión</a>
+      <button id="menu-btn" class="menu-trigger" type="button" aria-expanded="false" aria-controls="menu-overlay">
+        <span id="menu-btn-label">Menú</span>
+        <span class="menu-lines" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
   </header>
+
+  <div id="menu-overlay" class="menu-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menú principal">
+    <div class="menu-grid">
+      <nav class="menu-nav" aria-label="Navegación principal">
+        <a class="menu-link" href="#estudio" style="--md: 60ms" data-preview="assets/img/hero-celia.jpg" data-caption="Estudio · Lotes multiformato">
+          <span class="menu-num">01</span>
+          <span class="menu-title">Estudio</span>
+          <span class="menu-note">Lote de campaña</span>
+        </a>
+        <a class="menu-link" href="#trabajos" style="--md: 110ms" data-preview="assets/img/trabajo-sastreria.jpg" data-caption="Trabajos · Dirección editorial">
+          <span class="menu-num">02</span>
+          <span class="menu-title">Trabajos</span>
+          <span class="menu-note">Selección visual</span>
+        </a>
+        <a class="menu-link" href="#proyectos" style="--md: 160ms" data-preview="assets/img/trabajo-cromo.jpg" data-caption="Marcas · Dirección activa">
+          <span class="menu-num">03</span>
+          <span class="menu-title">Marcas</span>
+          <span class="menu-note">OUTTLAW · MadCine</span>
+        </a>
+        <a class="menu-link" href="#servicios" style="--md: 210ms" data-preview="assets/img/trabajo-cosmetica.jpg" data-caption="Servicios · Producto y digital">
+          <span class="menu-num">04</span>
+          <span class="menu-title">Servicios</span>
+          <span class="menu-note">Capacidades B2B</span>
+        </a>
+        <a class="menu-link" href="#proceso" style="--md: 260ms" data-preview="assets/img/trabajo-audio.jpg" data-caption="Proceso · De brief a entrega">
+          <span class="menu-num">05</span>
+          <span class="menu-title">Proceso</span>
+          <span class="menu-note">4 pasos</span>
+        </a>
+        <a class="menu-link" href="#contacto" style="--md: 310ms" data-preview="assets/img/trabajo-reloj.jpg" data-caption="Contacto · Madrid">
+          <span class="menu-num">06</span>
+          <span class="menu-title">Contacto</span>
+          <span class="menu-note">Solicitar reunión</span>
+        </a>
+      </nav>
+
+      <aside class="menu-preview-col" aria-hidden="true">
+        <div class="menu-preview-frame" id="menu-preview-frame">
+          <img id="menu-preview-img" src="assets/img/hero-celia.jpg" alt="">
+        </div>
+        <div class="menu-preview-caption">
+          <span id="menu-preview-caption">Estudio · Lotes multiformato</span>
+          <span>Creación con IA</span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="menu-footer">
+      <a class="menu-footer-mail" href="mailto:hello@synoramodels.com">hello@synoramodels.com</a>
+      <span>Madrid · España</span>
+      <div class="menu-footer-links">
+        <a href="https://www.instagram.com/synoramodels/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/alvaromartinpok/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://pokmadriz.github.io/" target="_blank" rel="noopener">Portfolio de POK</a>
+      </div>
+    </div>
+  </div>
 
   <main id="inicio">
     <section class="hero" aria-label="Presentación">
@@ -113,7 +168,7 @@
       <div class="hero-copy">
         <span class="hero-eyebrow">Agencia creativa B2B · Madrid</span>
         <h1>Dirección creativa y producción visual con IA para empresas</h1>
-        <p class="hero-sub">Campañas, catálogo y contenido mensual a escala. Tecnología para producir rápido y criterio humano para cuidar tu marca.</p>
+        <p class="hero-sub">Campañas, catálogo y vídeo a escala para marcas de producto físico o servicio digital.</p>
         <div class="actions">
           <a class="btn" href="#contacto">Solicitar reunión</a>
           <a class="btn ghost" href="#estudio">Probar estudio</a>
@@ -128,22 +183,47 @@
       <span>Campañas</span>
       <span>Catálogo</span>
       <span>Vídeo vertical</span>
-      <span>Redes sociales</span>
+      <span>Web y apps</span>
       <span>Anuncios</span>
       <span>Presentaciones</span>
     </div>
+
+    <section id="emblema" class="emblem-section section-bordered" aria-label="Emblema 3D y enfoque">
+      <div class="emblem-shell">
+        <div class="emblem-stage" id="emblem-stage" data-reveal>
+          <canvas id="synora-3d-canvas" aria-label="Emblema tridimensional metálico de Synora"></canvas>
+          <div class="emblem-fallback" aria-hidden="true">
+            <div class="emblem-fallback-inner" id="emblem-fallback-inner">
+              <img src="assets/img/logo-mark.png" alt="">
+            </div>
+          </div>
+          <span class="emblem-tag">Desliza para rotar</span>
+        </div>
+
+        <div class="emblem-copy" data-reveal style="--d: 90ms">
+          <span class="eyebrow">Escala y criterio</span>
+          <h2>Producción visual sin rodaje físico.</h2>
+          <p class="emblem-lead">Tecnología para producir campañas completas en días. Dirección humana para cuidar la identidad de tu empresa.</p>
+          <ul class="emblem-pillars">
+            <li><span>01</span>Producto físico: moda, cosmética, tecnología o accesorios</li>
+            <li><span>02</span>Servicio digital: telecomunicaciones, apps, eSIMs y software</li>
+            <li><span>03</span>Un sistema visual coherente en todos tus formatos</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
     <section id="estudio" class="section-bordered">
       <div class="head" data-reveal>
         <div>
           <span class="eyebrow">Estudio interactivo</span>
-          <h2>Prueba cómo construimos una campaña</h2>
+          <h2>Prueba un lote de campaña</h2>
         </div>
-        <p>Elige protagonista, dirección y formato para ver cómo una misma dirección de arte se despliega en un set completo de piezas listas para publicar.</p>
+        <p>De producto físico a servicios digitales: un mismo sistema visual desplegado en los 4 formatos clave.</p>
       </div>
 
       <div class="gen-shell" data-reveal style="--d: 80ms">
-        <div class="gen-controls" aria-label="Configurador de campaña">
+        <div class="gen-controls" aria-label="Configurador de lote de campaña">
           <div class="gen-group">
             <div class="gen-label">
               <span>01 · Protagonista</span>
@@ -170,63 +250,51 @@
 
           <div class="gen-group">
             <div class="gen-label">
-              <span>03 · Formato</span>
+              <span>03 · Formato principal</span>
               <span id="gen-ratio-state">4:5 Feed</span>
             </div>
-            <div class="gen-pills" role="group" aria-label="Formato de salida">
-              <button type="button" class="gen-pill gen-pill-ratio" data-ratio="4:5" data-ratio-label="4:5 Feed" aria-pressed="true">4:5 <small>Feed</small></button>
-              <button type="button" class="gen-pill gen-pill-ratio" data-ratio="9:16" data-ratio-label="9:16 Vertical" aria-pressed="false">9:16 <small>Vertical</small></button>
-              <button type="button" class="gen-pill gen-pill-ratio" data-ratio="16:9" data-ratio-label="16:9 Presentación" aria-pressed="false">16:9 <small>Presentación</small></button>
-              <button type="button" class="gen-pill gen-pill-ratio" data-ratio="1:1" data-ratio-label="1:1 Catálogo" aria-pressed="false">1:1 <small>Catálogo</small></button>
+            <div class="gen-pills" role="group" aria-label="Formato principal">
+              <button type="button" class="gen-pill" data-ratio="4:5" data-label="4:5 Feed" aria-pressed="true">4:5 Feed</button>
+              <button type="button" class="gen-pill" data-ratio="9:16" data-label="9:16 Vertical" aria-pressed="false">9:16 Vertical</button>
+              <button type="button" class="gen-pill" data-ratio="16:9" data-label="16:9 Web" aria-pressed="false">16:9 Web</button>
+              <button type="button" class="gen-pill" data-ratio="1:1" data-label="1:1 Catálogo" aria-pressed="false">1:1 Catálogo</button>
             </div>
           </div>
 
-          <div class="gen-cta-wrap">
-            <button type="button" class="btn gen-submit" id="gen-run">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
-              </svg>
-              <span>Generar campaña</span>
-            </button>
-            <p class="gen-hint">Simulación en tiempo real con piezas reales de Synora. Todas las imágenes están creadas con IA y los modelos son personajes ficticios.</p>
+          <div class="gen-run-wrap">
+            <div class="gen-run-row">
+              <button type="button" class="btn" id="gen-run">Generar lote de campaña</button>
+              <span class="gen-quota" id="gen-quota" role="status">2 pruebas disponibles</span>
+            </div>
+
+            <div class="gen-limit-box" id="gen-limit-box" aria-live="polite">
+              <p>Has visto 2 muestras del estudio. Para ver una propuesta adaptada a tu marca, solicita una reunión.</p>
+              <div>
+                <a class="btn" href="#contacto">Solicitar reunión</a>
+              </div>
+            </div>
           </div>
         </div>
 
         <div class="gen-stage-col">
-          <div class="gen-stage" id="gen-stage">
-            <div class="gen-stage-top">
-              <span class="gen-badge" id="gen-badge">Celia Bianchi · Editorial · 4:5</span>
-              <span class="gen-ai-tag" id="gen-ai-tag">Imágenes creadas con IA · Modelo ficticio</span>
-            </div>
-            <div class="gen-frame-3d tilt-scroll" id="gen-frame-3d">
-              <div class="gen-frame" id="gen-frame" data-ratio="4:5" title="Toca para alternar pieza de la campaña">
-                <img id="gen-img" src="assets/img/hero-celia.jpg" alt="Pieza editorial principal con Celia Bianchi, modelo ficticia creada con IA">
-                <div class="gen-sweep" aria-hidden="true"></div>
-                <div class="gen-glare" aria-hidden="true"></div>
+          <div class="gen-viewport">
+            <div class="gen-frame" id="gen-frame" data-ratio="4:5">
+              <img id="gen-img" src="assets/img/hero-celia.jpg" alt="Retrato editorial de Celia Bianchi creado con IA" style="object-position: 50% 18%">
+              <div class="gen-scan" aria-hidden="true"></div>
+              <div class="gen-overlay-top">
+                <span class="gen-chip" id="gen-badge">Celia Bianchi · Editorial · 4:5</span>
+              </div>
+              <div class="gen-overlay-bottom">
+                <span class="gen-chip" id="gen-ai-tag">Creación con IA · Modelo ficticia</span>
               </div>
             </div>
           </div>
 
-          <div class="gen-sheet" aria-live="polite">
-            <div class="gen-sheet-item">
-              <span>Dirección de arte</span>
-              <strong id="gen-meta-art">Clave baja, contraste editorial y luz lateral</strong>
-            </div>
-            <div class="gen-sheet-item">
-              <span>Encuadre activo</span>
-              <strong id="gen-meta-frame">4:5 · Publicación principal y portada</strong>
-            </div>
-            <div class="gen-sheet-item">
-              <span>Entregables del set</span>
-              <strong id="gen-meta-pack">12 piezas maestras + adaptaciones a 4 formatos</strong>
-            </div>
+          <div class="gen-batch-head">
+            <span>Lote sincronizado · 4 entregables</span>
+            <strong id="gen-batch-label">Editorial · Celia Bianchi</strong>
           </div>
-
-          <div class="gen-strip-head">
-            <span>Piezas generadas en esta campaña</span>
-            <small>Toca cualquier pieza para inspeccionarla</small>
-          </div>
-          <div class="gen-strip" id="gen-strip" role="group" aria-label="Piezas de la campaña generada"></div>
+          <div class="gen-strip" id="gen-strip" role="group" aria-label="Entregables del lote"></div>
         </div>
       </div>
     </section>
@@ -235,40 +303,40 @@
       <div class="head" data-reveal>
         <div>
           <span class="eyebrow">Selección visual</span>
-          <h2>Trabajos con acabado editorial</h2>
+          <h2>Acabado editorial</h2>
         </div>
-        <p>Dirección de arte propia. Todas las piezas están generadas con IA y los modelos son personajes ficticios.</p>
+        <p>Imágenes creadas con IA. Todos los modelos son personajes ficticios.</p>
       </div>
       <div class="grid">
-        <figure class="big pos-top tilt-card tilt-scroll" data-reveal>
-          <img loading="lazy" src="assets/img/trabajo-sastreria.jpg" alt="Escena editorial de sastrería en arquitectura oscura con Mattia Ricci, modelo ficticio generado con IA">
+        <figure class="big pos-top tilt-scroll" data-reveal>
+          <img loading="lazy" src="assets/img/trabajo-sastreria.jpg" alt="Escena editorial de sastrería con Mattia Ricci, modelo ficticio generado con IA">
           <figcaption>Editorial y sastrería<small>Mattia Ricci · creación con IA</small></figcaption>
         </figure>
-        <figure class="pos-mid tilt-card tilt-scroll" data-reveal style="--d: 80ms">
-          <img loading="lazy" src="assets/img/trabajo-audio.jpg" alt="Bodegón macro de auricular negro mate y detalle cromado sobre piedra oscura creado con IA">
-          <figcaption>Producto y detalle macro<small>Tecnología · creación con IA</small></figcaption>
+        <figure class="pos-mid tilt-scroll" data-reveal style="--d: 70ms">
+          <img loading="lazy" src="assets/img/trabajo-audio.jpg" alt="Bodegón macro de auricular negro mate y cromo generado con IA">
+          <figcaption>Tecnología macro<small>Producto · creación con IA</small></figcaption>
         </figure>
-        <figure class="tilt-card tilt-scroll" data-reveal style="--d: 140ms">
-          <img loading="lazy" src="assets/img/trabajo-reloj.jpg" alt="Reloj minimalista sobre mano de piedra oscura generado con IA">
+        <figure class="tilt-scroll" data-reveal style="--d: 130ms">
+          <img loading="lazy" src="assets/img/trabajo-reloj.jpg" alt="Reloj minimalista sobre piedra oscura generado con IA">
           <figcaption>Relojería y piedra<small>Creación con IA</small></figcaption>
         </figure>
-        <figure class="wide pos-mid tilt-card tilt-scroll" data-reveal>
-          <img loading="lazy" src="assets/img/trabajo-cosmetica.jpg" alt="Campaña horizontal de cosmética en vidrio ahumado y aluminio negro sobre basalto creada con IA">
-          <figcaption>Campaña de cosmética<small>Bodegón editorial · creación con IA</small></figcaption>
+        <figure class="wide pos-mid tilt-scroll" data-reveal>
+          <img loading="lazy" src="assets/img/trabajo-cosmetica.jpg" alt="Campaña horizontal de cosmética en vidrio ahumado sobre basalto creada con IA">
+          <figcaption>Campaña de cosmética<small>Bodegón · creación con IA</small></figcaption>
         </figure>
-        <figure class="pos-top tilt-card tilt-scroll" data-reveal style="--d: 80ms">
+        <figure class="pos-top tilt-scroll" data-reveal style="--d: 70ms">
           <img loading="lazy" src="assets/img/trabajo-celia.jpg" alt="Retrato editorial de Celia Bianchi, modelo ficticia generada con IA">
           <figcaption>Retrato editorial<small>Celia Bianchi · creación con IA</small></figcaption>
         </figure>
-        <figure class="tall-3 tilt-card tilt-scroll" data-reveal>
+        <figure class="tilt-scroll" data-reveal>
           <img loading="lazy" src="assets/img/trabajo-fragancia.jpg" alt="Campaña de lanzamiento de fragancia con frasco monumental creado con IA">
-          <figcaption>Lanzamiento de fragancia<small>Creación con IA</small></figcaption>
+          <figcaption>Lanzamiento de producto<small>Creación con IA</small></figcaption>
         </figure>
-        <figure class="tall-3 tilt-card tilt-scroll" data-reveal style="--d: 80ms">
+        <figure class="tilt-scroll" data-reveal style="--d: 70ms">
           <img loading="lazy" src="assets/img/trabajo-joyeria.jpg" alt="Campaña de joyería entre cristales con Valentina Mendoza, modelo ficticia generada con IA">
           <figcaption>Joyería y reflejo<small>Valentina Mendoza · creación con IA</small></figcaption>
         </figure>
-        <figure class="tall-3 tilt-card tilt-scroll" data-reveal style="--d: 160ms">
+        <figure class="tilt-scroll" data-reveal style="--d: 140ms">
           <img loading="lazy" src="assets/img/trabajo-cromo.jpg" alt="Escultura fluida de cromo líquido sobre negro puro generada con IA">
           <figcaption>Identidad visual<small>Creación con IA</small></figcaption>
         </figure>
@@ -279,9 +347,9 @@
       <div class="head" data-reveal>
         <div>
           <span class="eyebrow">Empresas y proyectos</span>
-          <h2>Marcas que ya trabajan con nuestra dirección</h2>
+          <h2>Marcas con nuestra dirección</h2>
         </div>
-        <p>Proyectos activos bajo dirección creativa de Álvaro Martín. Seleccionamos pocas marcas a la vez para cuidar cada entrega.</p>
+        <p>Proyectos activos bajo dirección creativa de Álvaro Martín.</p>
       </div>
       <div class="partners-grid">
         <article class="partner spotlight-card" data-reveal>
@@ -309,57 +377,53 @@
       <div class="head" data-reveal>
         <div>
           <span class="eyebrow">Capacidades</span>
-          <h2>Qué producimos para tu empresa</h2>
+          <h2>Qué producimos</h2>
         </div>
-        <p>Definimos volumen, formatos y calendario contigo, y lo recibes por escrito antes de empezar.</p>
+        <p>Para empresas de producto físico, tecnología o servicios digitales.</p>
       </div>
       <div class="row" data-reveal>
-        <h3>Contenido mensual para redes</h3>
-        <p>Un ritmo continuo de imágenes y piezas verticales, planificado para que tu empresa no se quede sin qué publicar.</p>
+        <h3>Campañas y lanzamientos</h3>
+        <p>Concepto, key visuals y variantes listas para anunciar productos físicos o servicios digitales.</p>
         <ul>
-          <li>Publicaciones</li>
-          <li>Historias</li>
-          <li>Calendario</li>
+          <li>Anuncios</li>
+          <li>Lanzamientos</li>
         </ul>
       </div>
       <div class="row" data-reveal>
         <h3>Catálogo y producto</h3>
-        <p>Fotografía de producto, bodegones y escenas de uso listas para tienda online y equipo comercial.</p>
+        <p>Bodegones, fichas y escenas de uso para tienda online, apps y equipo comercial.</p>
         <ul>
           <li>Ecommerce</li>
-          <li>Fichas</li>
           <li>Dosieres</li>
         </ul>
       </div>
       <div class="row" data-reveal>
-        <h3>Campañas y lanzamientos</h3>
-        <p>Concepto, dirección de arte y activos para presentar un producto, una colección o un reposicionamiento.</p>
+        <h3>Contenido mensual</h3>
+        <p>Ritmo continuo de piezas para redes, web y comunicación corporativa.</p>
         <ul>
-          <li>Concepto</li>
-          <li>Anuncios</li>
-          <li>Variantes para test</li>
+          <li>Feed</li>
+          <li>Vertical</li>
         </ul>
       </div>
       <div class="row" data-reveal>
         <h3>Vídeo y movimiento</h3>
-        <p>Clips verticales y horizontales con IA, rodaje físico o formato híbrido, según lo que pida la idea.</p>
+        <p>Clips con IA o formato híbrido adaptados a reels, web y presentaciones.</p>
         <ul>
           <li>Reels</li>
-          <li>Anuncios en vídeo</li>
           <li>Web</li>
         </ul>
       </div>
       <div class="row" data-reveal>
         <h3>Modelos de marca con IA</h3>
-        <p>Perfiles ficticios y consistentes, creados para tu empresa e identificados siempre como IA.</p>
+        <p>Perfiles ficticios consistentes para tu empresa, declarados siempre como IA.</p>
         <ul>
-          <li>Casting virtual</li>
-          <li>Universo visual</li>
+          <li>Casting IA</li>
+          <li>Identidad</li>
         </ul>
       </div>
       <div class="row" data-reveal>
         <h3>Producción para agencias</h3>
-        <p>Un equipo externo de dirección de arte y producción cuando tu agencia necesita más capacidad.</p>
+        <p>Capacidad externa de dirección de arte y producción visual bajo marca blanca.</p>
         <ul>
           <li>Partner B2B</li>
         </ul>
@@ -370,26 +434,26 @@
       <div class="head" data-reveal>
         <div>
           <span class="eyebrow">Metodología</span>
-          <h2>De tu brief a tus archivos</h2>
+          <h2>Cómo trabajamos</h2>
         </div>
-        <p>Trato directo, sin intermediarios. Trabajamos con pocas empresas a la vez para controlar cada entrega.</p>
+        <p>Trato directo y calendario cerrado antes de empezar.</p>
       </div>
       <ol class="steps">
         <li data-reveal>
-          <h3>Nos cuentas</h3>
-          <p>La marca, el objetivo, los canales y las fechas.</p>
+          <h3>Brief</h3>
+          <p>Marca, objetivo, canales y fechas clave.</p>
         </li>
-        <li data-reveal style="--d: 80ms">
-          <h3>Nos reunimos</h3>
-          <p>Entre 15 y 30 minutos para ver encaje y enfoque.</p>
+        <li data-reveal style="--d: 70ms">
+          <h3>Reunión</h3>
+          <p>20 minutos para definir enfoque y volumen.</p>
         </li>
-        <li data-reveal style="--d: 160ms">
-          <h3>Recibes la propuesta</h3>
-          <p>Alcance, calendario, entregables y presupuesto por escrito.</p>
+        <li data-reveal style="--d: 140ms">
+          <h3>Propuesta</h3>
+          <p>Alcance, calendario y entregables por escrito.</p>
         </li>
-        <li data-reveal style="--d: 240ms">
-          <h3>Producimos</h3>
-          <p>Con rondas de revisión pactadas y archivos listos para publicar.</p>
+        <li data-reveal style="--d: 210ms">
+          <h3>Entrega</h3>
+          <p>Producción, revisión y archivos listos para publicar.</p>
         </li>
       </ol>
     </section>
@@ -401,20 +465,20 @@
       </div>
       <div data-reveal style="--d: 90ms">
         <details open>
-          <summary>¿Se indica que el contenido es IA?</summary>
-          <p>Sí. Todo modelo o escena generada con IA se declara y se entrega preparada para la etiqueta nativa de cada plataforma.</p>
+          <summary>¿Se declara que el contenido es IA?</summary>
+          <p>Sí. Toda pieza generada con IA se entrega preparada para la etiqueta nativa de cada plataforma.</p>
         </details>
         <details>
           <summary>¿Usáis rostros de personas reales?</summary>
-          <p>No sin cesión. Los modelos de Synora son personajes ficticios y no usamos logotipos de terceros sin autorización.</p>
+          <p>No sin cesión expresa. Los modelos de Synora son personajes ficticios.</p>
         </details>
         <details>
-          <summary>¿Hay paquetes cerrados?</summary>
-          <p>No. Ajustamos el volumen y los formatos a tu empresa y elaboramos una propuesta a medida tras la reunión.</p>
+          <summary>¿Trabajáis con cualquier sector?</summary>
+          <p>Sí. Producimos tanto para marcas de producto físico como para tecnología, telecomunicaciones, apps o servicios digitales.</p>
         </details>
         <details>
-          <summary>¿Quién dirige el trabajo?</summary>
-          <p>Álvaro Martín (POK), director creativo. Define composición, luz, tono y coherencia de cada proyecto.</p>
+          <summary>¿Quién dirige cada proyecto?</summary>
+          <p>Álvaro Martín (POK), director creativo, supervisa la dirección de arte y coherencia final.</p>
         </details>
       </div>
     </section>
@@ -423,17 +487,17 @@
       <div class="kinetic-track">
         <span>Dirección creativa B2B</span>
         <img src="assets/img/destello-chrome.png" alt="">
-        <span>Producción visual con IA</span>
+        <span>Producto físico y servicio digital</span>
         <img src="assets/img/destello-chrome.png" alt="">
-        <span>Catálogo y campañas</span>
+        <span>Campañas y catálogo con IA</span>
         <img src="assets/img/destello-chrome.png" alt="">
         <span>Modelos virtuales declarados</span>
         <img src="assets/img/destello-chrome.png" alt="">
         <span>Dirección creativa B2B</span>
         <img src="assets/img/destello-chrome.png" alt="">
-        <span>Producción visual con IA</span>
+        <span>Producto físico y servicio digital</span>
         <img src="assets/img/destello-chrome.png" alt="">
-        <span>Catálogo y campañas</span>
+        <span>Campañas y catálogo con IA</span>
         <img src="assets/img/destello-chrome.png" alt="">
         <span>Modelos virtuales declarados</span>
         <img src="assets/img/destello-chrome.png" alt="">
@@ -443,8 +507,8 @@
     <section class="contact section-bordered" id="contacto">
       <div class="contact-copy" data-reveal>
         <span class="eyebrow">Contacto</span>
-        <h2>Pongamos tu contenido en marcha</h2>
-        <p>Cuéntanos qué necesitas publicar. Respondemos en 24–48 horas laborables.</p>
+        <h2>Hablemos de tu campaña</h2>
+        <p>Producto físico o servicio digital. Respondemos en 24–48 horas laborables.</p>
         <a class="mail" href="mailto:hello@synoramodels.com">hello@synoramodels.com</a>
         <div class="contact-links">
           <a href="https://www.instagram.com/synoramodels/" target="_blank" rel="noopener">Instagram</a>
@@ -456,7 +520,7 @@
       <form id="brief" data-reveal style="--d: 90ms">
         <label>
           Empresa
-          <input name="empresa" required autocomplete="organization" placeholder="Nombre de tu empresa">
+          <input name="empresa" required autocomplete="organization" placeholder="Nombre de tu empresa o marca">
         </label>
         <label>
           Nombre y cargo
@@ -469,17 +533,17 @@
         <label>
           Qué necesitas
           <select name="tipo">
-            <option>Contenido mensual para redes</option>
+            <option>Campaña o lanzamiento (producto o servicio digital)</option>
             <option>Catálogo y producto</option>
-            <option>Campaña o lanzamiento</option>
-            <option>Vídeo</option>
+            <option>Contenido mensual para redes y web</option>
+            <option>Vídeo y piezas verticales</option>
             <option>Modelo de marca con IA</option>
             <option>Producción para agencia</option>
           </select>
         </label>
         <label class="full">
           Proyecto y plazos
-          <textarea name="mensaje" rows="3" required placeholder="Cuéntanos canales, volumen aproximado y fechas objetivo."></textarea>
+          <textarea name="mensaje" rows="3" required placeholder="Sector, producto o servicio, canales y fechas objetivo."></textarea>
         </label>
         <div class="full actions">
           <button class="btn" type="submit">Preparar correo</button>
@@ -493,7 +557,7 @@
   <footer>
     <div class="giant" aria-hidden="true" data-reveal>Synora</div>
     <div class="legal">
-      <p>Dirección creativa y producción de contenido visual con IA para empresas. Madrid. Las imágenes y modelos de esta web son creaciones generadas con IA, no personas reales.</p>
+      <p>Dirección creativa y producción visual con IA para empresas. Madrid. Las imágenes y modelos de esta web son creaciones generadas con IA, no personas reales.</p>
       <a href="#inicio">Volver arriba</a>
     </div>
   </footer>
@@ -503,7 +567,7 @@
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const $ = (sel) => document.querySelector(sel);
 
-      // 1. Build seamless looping hero columns
+      // 1. Hero counter-scrolling columns
       document.querySelectorAll('.track').forEach((track) => {
         const list = track.dataset.imgs.split(',');
         track.innerHTML = [...list, ...list]
@@ -511,11 +575,62 @@
           .join('');
       });
 
-      const header = $('header');
-      const menuBtn = $('#menu');
-      const progressBar = $('#scroll-progress');
+      const pauseBtn = $('#pause');
+      const wall = $('.wall');
+      pauseBtn.addEventListener('click', () => {
+        const paused = wall.classList.toggle('paused');
+        pauseBtn.setAttribute('aria-pressed', String(paused));
+        pauseBtn.textContent = paused ? 'Reanudar fondo' : 'Pausar fondo';
+      });
 
-      // 2. Sticky header blur + ultra-thin reading progress bar + subtle scroll 3D
+      // 2. Fullscreen Editorial Menu Overlay
+      const header = $('#site-header');
+      const menuBtn = $('#menu-btn');
+      const menuBtnLabel = $('#menu-btn-label');
+      const menuOverlay = $('#menu-overlay');
+      const previewFrame = $('#menu-preview-frame');
+      const previewImg = $('#menu-preview-img');
+      const previewCaption = $('#menu-preview-caption');
+      let previewTimer = null;
+
+      const setMenu = (open) => {
+        menuOverlay.classList.toggle('is-open', open);
+        menuOverlay.setAttribute('aria-hidden', String(!open));
+        menuBtn.setAttribute('aria-expanded', String(open));
+        menuBtnLabel.textContent = open ? 'Cerrar' : 'Menú';
+        document.body.classList.toggle('menu-open', open);
+      };
+
+      menuBtn.addEventListener('click', () => {
+        const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+        setMenu(!isOpen);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menuOverlay.classList.contains('is-open')) {
+          setMenu(false);
+          menuBtn.focus();
+        }
+      });
+
+      menuOverlay.querySelectorAll('.menu-link').forEach((link) => {
+        link.addEventListener('click', () => setMenu(false));
+        link.addEventListener('mouseenter', () => {
+          const src = link.dataset.preview;
+          const cap = link.dataset.caption;
+          if (!src || previewImg.getAttribute('src') === src) return;
+          previewFrame.classList.add('is-switching');
+          clearTimeout(previewTimer);
+          previewTimer = setTimeout(() => {
+            previewImg.src = src;
+            previewCaption.textContent = cap || '';
+            previewFrame.classList.remove('is-switching');
+          }, 140);
+        });
+      });
+
+      // 3. Scroll progress + header blur + subtle gallery scroll depth
+      const progressBar = $('#scroll-progress');
       const scrollTiltEls = Array.from(document.querySelectorAll('.tilt-scroll'));
       let scrollTicking = false;
 
@@ -533,15 +648,13 @@
         if (!reducedMotion) {
           const vh = window.innerHeight || 800;
           scrollTiltEls.forEach((el) => {
-            if (el.dataset.hovering === 'true') return;
             const rect = el.getBoundingClientRect();
             if (rect.bottom < -120 || rect.top > vh + 120) return;
             const center = (rect.top + rect.height * 0.5) / vh - 0.5;
             const clamped = Math.max(-1, Math.min(1, center));
-            const rotX = (-clamped * 4.5).toFixed(2);
-            const shiftY = (clamped * 10).toFixed(1);
-            const scale = (1 - Math.abs(clamped) * 0.022).toFixed(4);
-            el.style.transform = 'perspective(1200px) rotateX(' + rotX + 'deg) translateY(' + shiftY + 'px) scale(' + scale + ')';
+            const rotX = (-clamped * 3.8).toFixed(2);
+            const shiftY = (clamped * 8).toFixed(1);
+            el.style.transform = 'perspective(1200px) rotateX(' + rotX + 'deg) translateY(' + shiftY + 'px)';
           });
         }
       };
@@ -557,150 +670,151 @@
       window.addEventListener('resize', requestScrollUpdate, { passive: true });
       updateScrollEffects();
 
-      // 3. Mobile menu
-      const setMenu = (open) => {
-        header.classList.toggle('open', open);
-        menuBtn.setAttribute('aria-expanded', String(open));
-        menuBtn.textContent = open ? 'Cerrar' : 'Menú';
-      };
-      menuBtn.addEventListener('click', () => setMenu(!header.classList.contains('open')));
-      document.querySelectorAll('nav a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
-
-      // 4. Pause / resume hero wall
-      const pauseBtn = $('#pause');
-      const wall = $('.wall');
-      pauseBtn.addEventListener('click', () => {
-        const paused = wall.classList.toggle('paused');
-        pauseBtn.textContent = paused ? 'Reanudar fondo' : 'Pausar fondo';
-        pauseBtn.setAttribute('aria-pressed', String(paused));
+      // 4. Spotlight hover on partner cards
+      document.querySelectorAll('.spotlight-card').forEach((card) => {
+        card.addEventListener('pointermove', (e) => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        });
       });
 
-      // 5. Interactive B2B Campaign Generator
-      const CAMPAIGNS = {
+      // 5. Modular Curated Studio Batch Generator (100% consistent + 2-run session limit)
+      const MAX_RUNS = 2;
+      const STORAGE_KEY = 'synora_studio_runs_v4';
+
+      const STUDIO_CATALOG = {
         celia: {
           name: 'Celia Bianchi',
-          aiTag: 'Imágenes creadas con IA · Modelo ficticia',
+          aiTag: 'Creación con IA · Modelo ficticia',
           dirs: {
             editorial: {
               label: 'Editorial',
-              art: 'Clave baja, luz lateral suave y retrato de marca',
-              pack: '12 piezas editoriales + adaptaciones a 4 formatos',
-              items: [
-                { src: 'assets/img/hero-celia.jpg', title: 'Retrato maestro', pos: '50% 18%', alt: 'Retrato editorial principal con Celia Bianchi, modelo ficticia creada con IA' },
-                { src: 'assets/img/trabajo-celia.jpg', title: 'Primer plano', pos: '50% 20%', alt: 'Primer plano editorial de Celia Bianchi creada con IA' },
-                { src: 'assets/img/trabajo-perfil.jpg', title: 'Perfil arquitectónico', pos: '50% 22%', alt: 'Perfil editorial en arquitectura oscura generado con IA' },
-                { src: 'assets/img/trabajo-cromo.jpg', title: 'Textura de cierre', pos: '50% 50%', alt: 'Escultura de cromo líquido sobre negro puro generada con IA' }
+              batch: [
+                { ratio: '4:5', ratioLabel: '4:5 Feed', src: 'assets/img/hero-celia.jpg', title: 'Retrato maestro', pos: '50% 18%', alt: 'Retrato editorial principal de Celia Bianchi creada con IA' },
+                { ratio: '9:16', ratioLabel: '9:16 Vertical', src: 'assets/img/trabajo-celia.jpg', title: 'Primer plano vertical', pos: '50% 18%', alt: 'Primer plano vertical de Celia Bianchi creada con IA' },
+                { ratio: '16:9', ratioLabel: '16:9 Web', src: 'assets/img/trabajo-perfil.jpg', title: 'Perfil clave baja', pos: '50% 24%', alt: 'Perfil editorial en clave baja de Celia Bianchi creada con IA' },
+                { ratio: '1:1', ratioLabel: '1:1 Catálogo', src: 'assets/img/trabajo-celia.jpg', title: 'Encuadre ficha', pos: '50% 20%', alt: 'Encuadre cuadrado de catálogo de Celia Bianchi creada con IA' }
               ]
             },
             campana: {
               label: 'Campaña',
-              art: 'Impacto de lanzamiento con reflejo y narrativa visual',
-              pack: '16 activos de campaña + variantes para anuncios',
-              items: [
-                { src: 'assets/img/trabajo-celia.jpg', title: 'Key visual', pos: '50% 18%', alt: 'Key visual de campaña con Celia Bianchi, modelo ficticia creada con IA' },
-                { src: 'assets/img/trabajo-joyeria.jpg', title: 'Brillo y reflejo', pos: '50% 22%', alt: 'Campaña editorial de joyería entre cristales generada con IA' },
-                { src: 'assets/img/trabajo-fragancia.jpg', title: 'Bodegón apoyo', pos: '50% 45%', alt: 'Campaña de fragancia sobre piedra oscura generada con IA' },
-                { src: 'assets/img/hero-celia.jpg', title: 'Portada vertical', pos: '50% 18%', alt: 'Portada de campaña con Celia Bianchi creada con IA' }
+              batch: [
+                { ratio: '4:5', ratioLabel: '4:5 Feed', src: 'assets/img/trabajo-celia.jpg', title: 'Key visual campaña', pos: '50% 18%', alt: 'Key visual de campaña con Celia Bianchi creada con IA' },
+                { ratio: '9:16', ratioLabel: '9:16 Vertical', src: 'assets/img/hero-celia.jpg', title: 'Portada anuncios', pos: '50% 18%', alt: 'Portada vertical de campaña con Celia Bianchi creada con IA' },
+                { ratio: '16:9', ratioLabel: '16:9 Web', src: 'assets/img/trabajo-perfil.jpg', title: 'Banner lanzamiento', pos: '50% 26%', alt: 'Banner horizontal de campaña con Celia Bianchi creada con IA' },
+                { ratio: '1:1', ratioLabel: '1:1 Catálogo', src: 'assets/img/hero-celia.jpg', title: 'Pieza social', pos: '50% 16%', alt: 'Pieza cuadrada de campaña con Celia Bianchi creada con IA' }
               ]
             },
             catalogo: {
               label: 'Catálogo',
-              art: 'Consistencia de encuadre y fondo limpio para ficha',
-              pack: '24 piezas de catálogo + recortes para ecommerce',
-              items: [
-                { src: 'assets/img/trabajo-perfil.jpg', title: 'Plano catálogo', pos: '50% 20%', alt: 'Plano de catálogo editorial generado con IA' },
-                { src: 'assets/img/trabajo-valentina.jpg', title: 'Variante lookbook', pos: '50% 20%', alt: 'Variante de lookbook con modelo ficticia generada con IA' },
-                { src: 'assets/img/hero-celia.jpg', title: 'Encuadre principal', pos: '50% 22%', alt: 'Encuadre principal de catálogo con Celia Bianchi creada con IA' },
-                { src: 'assets/img/trabajo-joyeria.jpg', title: 'Detalle complemento', pos: '50% 26%', alt: 'Detalle editorial de complemento generado con IA' }
+              batch: [
+                { ratio: '4:5', ratioLabel: '4:5 Feed', src: 'assets/img/trabajo-perfil.jpg', title: 'Plano estudio', pos: '50% 22%', alt: 'Plano de estudio de Celia Bianchi creada con IA' },
+                { ratio: '9:16', ratioLabel: '9:16 Vertical', src: 'assets/img/trabajo-celia.jpg', title: 'Look vertical', pos: '50% 18%', alt: 'Look vertical de catálogo de Celia Bianchi creada con IA' },
+                { ratio: '16:9', ratioLabel: '16:9 Web', src: 'assets/img/hero-celia.jpg', title: 'Cabecera dosier', pos: '50% 22%', alt: 'Cabecera de dosier con Celia Bianchi creada con IA' },
+                { ratio: '1:1', ratioLabel: '1:1 Catálogo', src: 'assets/img/trabajo-celia.jpg', title: 'Ficha principal', pos: '50% 18%', alt: 'Ficha principal de Celia Bianchi creada con IA' }
               ]
             }
           }
         },
         mattia: {
           name: 'Mattia Ricci',
-          aiTag: 'Imágenes creadas con IA · Modelo ficticio',
+          aiTag: 'Creación con IA · Modelo ficticio',
           dirs: {
             editorial: {
               label: 'Editorial',
-              art: 'Sastrería en arquitectura oscura y luz direccional',
-              pack: '12 piezas editoriales + adaptaciones a 4 formatos',
-              items: [
-                { src: 'assets/img/trabajo-sastreria.jpg', title: 'Sastrería clave baja', pos: '50% 18%', alt: 'Escena editorial de sastrería con Mattia Ricci, modelo ficticio generado con IA' },
-                { src: 'assets/img/trabajo-mattia.jpg', title: 'Retrato de carácter', pos: '50% 18%', alt: 'Retrato editorial de Mattia Ricci creado con IA' },
-                { src: 'assets/img/trabajo-reloj.jpg', title: 'Detalle relojería', pos: '50% 42%', alt: 'Detalle de reloj minimalista sobre piedra oscura generado con IA' },
-                { src: 'assets/img/trabajo-cromo.jpg', title: 'Cierre de identidad', pos: '50% 50%', alt: 'Pieza abstracta de cromo líquido sobre negro puro creada con IA' }
+              batch: [
+                { ratio: '4:5', ratioLabel: '4:5 Feed', src: 'assets/img/trabajo-sastreria.jpg', title: 'Sastrería clave baja', pos: '50% 16%', alt: 'Escena editorial de sastrería con Mattia Ricci creado con IA' },
+                { ratio: '9:16', ratioLabel: '9:16 Vertical', src: 'assets/img/trabajo-mattia.jpg', title: 'Retrato vertical', pos: '50% 18%', alt: 'Retrato editorial vertical de Mattia Ricci creado con IA' },
+                { ratio: '16:9', ratioLabel: '16:9 Web', src: 'assets/img/trabajo-sastreria.jpg', title: 'Arquitectura web', pos: '50% 24%', alt: 'Encuadre web de Mattia Ricci en arquitectura oscura creado con IA' },
+                { ratio: '1:1', ratioLabel: '1:1 Catálogo', src: 'assets/img/trabajo-mattia.jpg', title: 'Primer plano', pos: '50% 18%', alt: 'Primer plano cuadrado de Mattia Ricci creado con IA' }
               ]
             },
             campana: {
               label: 'Campaña',
-              art: 'Presencia ejecutiva con contraste alto y producto asociado',
-              pack: '16 activos de campaña + versiones para LinkedIn e IG',
-              items: [
-                { src: 'assets/img/trabajo-mattia.jpg', title: 'Key visual', pos: '50% 18%', alt: 'Key visual de campaña con Mattia Ricci creado con IA' },
-                { src: 'assets/img/trabajo-sastreria.jpg', title: 'Escena arquitectura', pos: '50% 18%', alt: 'Escena corporativa de sastrería con Mattia Ricci creada con IA' },
-                { src: 'assets/img/trabajo-audio.jpg', title: 'Producto macro', pos: '50% 46%', alt: 'Bodegón macro de auricular negro mate y cromo generado con IA' },
-                { src: 'assets/img/trabajo-reloj.jpg', title: 'Acabado material', pos: '50% 42%', alt: 'Bodegón de relojería minimalista sobre piedra oscura creado con IA' }
+              batch: [
+                { ratio: '4:5', ratioLabel: '4:5 Feed', src: 'assets/img/trabajo-mattia.jpg', title: 'Key visual', pos: '50% 18%', alt: 'Key visual de campaña con Mattia Ricci creado con IA' },
+                { ratio: '9:16', ratioLabel: '9:16 Vertical', src: 'assets/img/trabajo-sastreria.jpg', title: 'Anuncio vertical', pos: '50% 18%', alt: 'Anuncio vertical con Mattia Ricci creado con IA' },
+                { ratio: '16:9', ratioLabel: '16:9 Web', src: 'assets/img/trabajo-sastreria.jpg', title: 'Presentación B2B', pos: '50% 22%', alt: 'Banner de presentación con Mattia Ricci creado con IA' },
+                { ratio: '1:1', ratioLabel: '1:1 Catálogo', src: 'assets/img/trabajo-sastreria.jpg', title: 'Plano medio', pos: '50% 15%', alt: 'Plano medio de campaña con Mattia Ricci creado con IA' }
               ]
             },
             catalogo: {
               label: 'Catálogo',
-              art: 'Planos limpios de prenda y accesorios en clave oscura',
-              pack: '24 piezas de catálogo + dosier comercial B2B',
-              items: [
-                { src: 'assets/img/trabajo-sastreria.jpg', title: 'Look principal', pos: '50% 20%', alt: 'Look principal de catálogo con Mattia Ricci creado con IA' },
-                { src: 'assets/img/trabajo-reloj.jpg', title: 'Accesorio 01', pos: '50% 44%', alt: 'Accesorio de relojería sobre piedra creado con IA' },
-                { src: 'assets/img/trabajo-mattia.jpg', title: 'Plano medio', pos: '50% 18%', alt: 'Plano medio de catálogo con Mattia Ricci generado con IA' },
-                { src: 'assets/img/trabajo-audio.jpg', title: 'Detalle técnico', pos: '50% 46%', alt: 'Detalle técnico de producto negro mate creado con IA' }
+              batch: [
+                { ratio: '4:5', ratioLabel: '4:5 Feed', src: 'assets/img/trabajo-sastreria.jpg', title: 'Look principal', pos: '50% 16%', alt: 'Look principal de catálogo con Mattia Ricci creado con IA' },
+                { ratio: '9:16', ratioLabel: '9:16 Vertical', src: 'assets/img/trabajo-sastreria.jpg', title: 'Cuerpo entero', pos: '50% 20%', alt: 'Plano entero de Mattia Ricci creado con IA' },
+                { ratio: '16:9', ratioLabel: '16:9 Web', src: 'assets/img/trabajo-mattia.jpg', title: 'Cabecera ficha', pos: '50% 22%', alt: 'Cabecera de ficha con Mattia Ricci creado con IA' },
+                { ratio: '1:1', ratioLabel: '1:1 Catálogo', src: 'assets/img/trabajo-mattia.jpg', title: 'Retrato estudio', pos: '50% 18%', alt: 'Retrato de estudio de Mattia Ricci creado con IA' }
               ]
             }
           }
         },
         producto: {
           name: 'Producto',
-          aiTag: 'Imágenes creadas con IA · Bodegón sin rodaje físico',
+          aiTag: 'Creación con IA · Sin rodaje físico',
           dirs: {
             editorial: {
               label: 'Editorial',
-              art: 'Vidrio ahumado, aluminio negro y piedra volcánica',
-              pack: '12 bodegones editoriales + composiciones horizontales',
-              items: [
-                { src: 'assets/img/trabajo-cosmetica.jpg', title: 'Cosmética basalto', pos: '50% 50%', alt: 'Campaña horizontal de cosmética en vidrio ahumado sobre basalto creada con IA' },
-                { src: 'assets/img/trabajo-audio.jpg', title: 'Audio macro', pos: '50% 48%', alt: 'Bodegón macro de auricular negro mate y cromo generado con IA' },
-                { src: 'assets/img/trabajo-fragancia.jpg', title: 'Fragancia vertical', pos: '50% 48%', alt: 'Lanzamiento de fragancia con frasco monumental creado con IA' },
-                { src: 'assets/img/trabajo-reloj.jpg', title: 'Relojería piedra', pos: '50% 45%', alt: 'Reloj minimalista sobre mano de piedra oscura generado con IA' }
+              batch: [
+                { ratio: '4:5', ratioLabel: '4:5 Feed', src: 'assets/img/trabajo-audio.jpg', title: 'Audio macro', pos: '50% 48%', alt: 'Bodegón macro de auricular negro mate y cromo generado con IA' },
+                { ratio: '9:16', ratioLabel: '9:16 Vertical', src: 'assets/img/trabajo-fragancia.jpg', title: 'Fragancia vertical', pos: '50% 48%', alt: 'Bodegón vertical de fragancia sobre piedra generado con IA' },
+                { ratio: '16:9', ratioLabel: '16:9 Web', src: 'assets/img/trabajo-cosmetica.jpg', title: 'Cosmética basalto', pos: '50% 50%', alt: 'Campaña horizontal de cosmética en vidrio ahumado creada con IA' },
+                { ratio: '1:1', ratioLabel: '1:1 Catálogo', src: 'assets/img/trabajo-reloj.jpg', title: 'Relojería piedra', pos: '50% 45%', alt: 'Reloj minimalista sobre piedra oscura generado con IA' }
               ]
             },
             campana: {
               label: 'Campaña',
-              art: 'Iluminación de estudio de alto contraste y escala monumental',
-              pack: '16 piezas de lanzamiento + adaptaciones web y ads',
-              items: [
-                { src: 'assets/img/trabajo-fragancia.jpg', title: 'Hero lanzamiento', pos: '50% 48%', alt: 'Pieza hero de lanzamiento de fragancia generada con IA' },
-                { src: 'assets/img/trabajo-cosmetica.jpg', title: 'Banner horizontal', pos: '50% 50%', alt: 'Banner horizontal de cosmética sobre basalto creado con IA' },
-                { src: 'assets/img/trabajo-cromo.jpg', title: 'Materia fluida', pos: '50% 50%', alt: 'Escultura de cromo líquido para campaña generada con IA' },
-                { src: 'assets/img/trabajo-audio.jpg', title: 'Detalle producto', pos: '50% 48%', alt: 'Detalle macro de auricular negro mate generado con IA' }
+              batch: [
+                { ratio: '4:5', ratioLabel: '4:5 Feed', src: 'assets/img/trabajo-fragancia.jpg', title: 'Hero lanzamiento', pos: '50% 48%', alt: 'Pieza hero de lanzamiento de producto generada con IA' },
+                { ratio: '9:16', ratioLabel: '9:16 Vertical', src: 'assets/img/trabajo-reloj.jpg', title: 'Anuncio vertical', pos: '50% 46%', alt: 'Anuncio vertical de relojería creado con IA' },
+                { ratio: '16:9', ratioLabel: '16:9 Web', src: 'assets/img/trabajo-cosmetica.jpg', title: 'Banner horizontal', pos: '50% 50%', alt: 'Banner horizontal de producto sobre basalto creado con IA' },
+                { ratio: '1:1', ratioLabel: '1:1 Catálogo', src: 'assets/img/trabajo-audio.jpg', title: 'Detalle producto', pos: '50% 48%', alt: 'Detalle macro de producto tecnológico creado con IA' }
               ]
             },
             catalogo: {
               label: 'Catálogo',
-              art: 'Nitidez de materiales y reflejos controlados para ecommerce',
-              pack: '24 fichas de producto + fondos listos para tienda',
-              items: [
-                { src: 'assets/img/trabajo-audio.jpg', title: 'Ficha tecnología', pos: '50% 48%', alt: 'Ficha de producto de auricular negro mate creada con IA' },
-                { src: 'assets/img/trabajo-reloj.jpg', title: 'Ficha relojería', pos: '50% 45%', alt: 'Ficha de reloj minimalista sobre piedra oscura creada con IA' },
-                { src: 'assets/img/trabajo-cosmetica.jpg', title: 'Línea cosmética', pos: '50% 50%', alt: 'Línea de cosmética en vidrio ahumado creada con IA' },
-                { src: 'assets/img/trabajo-fragancia.jpg', title: 'Edición fragancia', pos: '50% 48%', alt: 'Edición de fragancia sobre piedra creada con IA' }
+              batch: [
+                { ratio: '4:5', ratioLabel: '4:5 Feed', src: 'assets/img/trabajo-reloj.jpg', title: 'Ficha relojería', pos: '50% 45%', alt: 'Ficha de producto de relojería creada con IA' },
+                { ratio: '9:16', ratioLabel: '9:16 Vertical', src: 'assets/img/trabajo-audio.jpg', title: 'Ficha tecnología', pos: '50% 48%', alt: 'Ficha vertical de tecnología creada con IA' },
+                { ratio: '16:9', ratioLabel: '16:9 Web', src: 'assets/img/trabajo-cosmetica.jpg', title: 'Línea cosmética', pos: '50% 50%', alt: 'Línea horizontal de cosmética creada con IA' },
+                { ratio: '1:1', ratioLabel: '1:1 Catálogo', src: 'assets/img/trabajo-fragancia.jpg', title: 'Edición fragancia', pos: '50% 48%', alt: 'Ficha cuadrada de fragancia creada con IA' }
               ]
             }
           }
         }
       };
 
-      const RATIO_META = {
-        '4:5': '4:5 · Feed principal y publicación orgánica',
-        '9:16': '9:16 · Reels, historias y anuncios verticales',
-        '16:9': '16:9 · Presentación comercial, web y YouTube',
-        '1:1': '1:1 · Catálogo, ecommerce y carruseles'
+      const StudioProvider = {
+        mode: 'curated',
+        async generate({ subject, dir }) {
+          const subj = STUDIO_CATALOG[subject] || STUDIO_CATALOG.celia;
+          const dirObj = subj.dirs[dir] || subj.dirs.editorial;
+          return {
+            subjectName: subj.name,
+            aiTag: subj.aiTag,
+            dirLabel: dirObj.label,
+            batch: dirObj.batch
+          };
+        }
+      };
+      window.SynoraStudio = StudioProvider;
+
+      const getRuns = () => {
+        try {
+          const n = Number(sessionStorage.getItem(STORAGE_KEY) || '0');
+          return Number.isFinite(n) && n >= 0 ? Math.min(MAX_RUNS, n) : 0;
+        } catch {
+          return 0;
+        }
+      };
+
+      const setRuns = (n) => {
+        try {
+          sessionStorage.setItem(STORAGE_KEY, String(n));
+        } catch {
+          // ignore storage errors
+        }
       };
 
       const state = {
@@ -708,22 +822,37 @@
         dir: 'editorial',
         ratio: '4:5',
         ratioLabel: '4:5 Feed',
-        activeIndex: 0
+        activeIndex: 0,
+        runs: getRuns(),
+        currentBatch: STUDIO_CATALOG.celia.dirs.editorial.batch
       };
 
       const genFrame = $('#gen-frame');
       const genImg = $('#gen-img');
       const genBadge = $('#gen-badge');
       const genAiTag = $('#gen-ai-tag');
-      const genMetaArt = $('#gen-meta-art');
-      const genMetaFrame = $('#gen-meta-frame');
-      const genMetaPack = $('#gen-meta-pack');
+      const genBatchLabel = $('#gen-batch-label');
       const genStrip = $('#gen-strip');
       const genRunBtn = $('#gen-run');
+      const genQuota = $('#gen-quota');
+      const genLimitBox = $('#gen-limit-box');
       const subjectStateEl = $('#gen-subject-state');
       const dirStateEl = $('#gen-dir-state');
       const ratioStateEl = $('#gen-ratio-state');
       let genTimer = null;
+
+      const syncQuotaUI = () => {
+        const remaining = Math.max(0, MAX_RUNS - state.runs);
+        if (remaining === 0) {
+          genQuota.textContent = 'Límite de sesión alcanzado';
+          genRunBtn.disabled = true;
+          genLimitBox.classList.add('is-visible');
+        } else {
+          genQuota.textContent = remaining === 1 ? '1 prueba disponible' : remaining + ' pruebas disponibles';
+          genRunBtn.disabled = false;
+          genLimitBox.classList.remove('is-visible');
+        }
+      };
 
       const renderStrip = (items) => {
         genStrip.innerHTML = items
@@ -734,168 +863,142 @@
               '" aria-pressed="' +
               String(idx === state.activeIndex) +
               '">' +
-              '<img src="' +
+              '<div class="gen-thumb-media"><img src="' +
               item.src +
               '" alt="' +
               item.alt +
               '" style="object-position:' +
               item.pos +
-              '">' +
-              '<span>' +
+              '"></div>' +
+              '<div class="gen-thumb-meta">' +
+              '<span class="gen-thumb-ratio">' +
+              item.ratio +
+              '</span>' +
+              '<span class="gen-thumb-title">' +
               item.title +
               '</span>' +
-              '</button>'
+              '</div></button>'
           )
           .join('');
 
         genStrip.querySelectorAll('.gen-thumb').forEach((btn) => {
           btn.addEventListener('click', () => {
-            state.activeIndex = Number(btn.dataset.idx);
-            applyCampaign(true);
+            const idx = Number(btn.dataset.idx);
+            state.activeIndex = idx;
+            const chosen = state.currentBatch[idx];
+            if (chosen) {
+              state.ratio = chosen.ratio;
+              state.ratioLabel = chosen.ratioLabel;
+              syncPillGroup('[data-ratio]', 'ratio', state.ratio);
+              ratioStateEl.textContent = state.ratioLabel;
+            }
+            applyPreview(false);
           });
         });
       };
 
-      const applyCampaign = (animate) => {
-        const subj = CAMPAIGNS[state.subject];
-        const dirData = subj.dirs[state.dir];
-        const items = dirData.items;
-        if (state.activeIndex >= items.length) state.activeIndex = 0;
-        const current = items[state.activeIndex];
+      const syncPillGroup = (selector, key, val) => {
+        document.querySelectorAll(selector).forEach((b) => {
+          b.setAttribute('aria-pressed', String(b.dataset[key] === val));
+        });
+      };
 
-        if (subjectStateEl) subjectStateEl.textContent = subj.name;
-        if (dirStateEl) dirStateEl.textContent = dirData.label;
-        if (ratioStateEl) ratioStateEl.textContent = state.ratioLabel;
+      const applyPreview = (animate) => {
+        const subj = STUDIO_CATALOG[state.subject];
+        const dirObj = subj.dirs[state.dir];
+        const items = state.currentBatch;
+        const item = items[state.activeIndex] || items[0];
 
-        genFrame.dataset.ratio = state.ratio;
-        genBadge.textContent = subj.name + ' · ' + dirData.label + ' · ' + state.ratio;
-        genAiTag.textContent = subj.aiTag;
-        genMetaArt.textContent = dirData.art;
-        genMetaFrame.textContent = RATIO_META[state.ratio];
-        genMetaPack.textContent = dirData.pack;
-
-        const commitImage = () => {
-          genImg.src = current.src;
-          genImg.alt = current.alt;
-          genImg.style.objectPosition = current.pos;
+        const paint = () => {
+          genFrame.dataset.ratio = state.ratio;
+          genImg.src = item.src;
+          genImg.alt = item.alt;
+          genImg.style.objectPosition = item.pos;
+          genBadge.textContent = subj.name + ' · ' + dirObj.label + ' · ' + state.ratio;
+          genAiTag.textContent = subj.aiTag;
+          genBatchLabel.textContent = dirObj.label + ' · ' + subj.name;
           renderStrip(items);
         };
 
-        if (!animate || reducedMotion) {
-          commitImage();
+        if (animate && !reducedMotion) {
+          clearTimeout(genTimer);
+          genFrame.classList.remove('is-generating');
+          void genFrame.offsetWidth;
+          genFrame.classList.add('is-generating');
+          genTimer = setTimeout(() => {
+            paint();
+            setTimeout(() => genFrame.classList.remove('is-generating'), 120);
+          }, 220);
+        } else {
+          paint();
+        }
+      };
+
+      const runBatchGeneration = async () => {
+        if (state.runs >= MAX_RUNS) {
+          syncQuotaUI();
           return;
         }
+        state.runs += 1;
+        setRuns(state.runs);
+        syncQuotaUI();
 
-        clearTimeout(genTimer);
-        genFrame.classList.remove('is-generating');
-        genRunBtn.classList.remove('is-generating');
-        void genFrame.offsetWidth;
-        genFrame.classList.add('is-generating');
-        genRunBtn.classList.add('is-generating');
-
-        setTimeout(commitImage, 150);
-        genTimer = setTimeout(() => {
-          genFrame.classList.remove('is-generating');
-          genRunBtn.classList.remove('is-generating');
-        }, 460);
+        const result = await StudioProvider.generate({
+          subject: state.subject,
+          dir: state.dir,
+          ratio: state.ratio
+        });
+        state.currentBatch = result.batch;
+        const matchIdx = result.batch.findIndex((b) => b.ratio === state.ratio);
+        state.activeIndex = matchIdx >= 0 ? matchIdx : 0;
+        applyPreview(true);
       };
 
       document.querySelectorAll('[data-subject]').forEach((btn) => {
         btn.addEventListener('click', () => {
-          document.querySelectorAll('[data-subject]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
           state.subject = btn.dataset.subject;
-          state.activeIndex = 0;
-          applyCampaign(true);
+          subjectStateEl.textContent = STUDIO_CATALOG[state.subject].name;
+          syncPillGroup('[data-subject]', 'subject', state.subject);
+          if (state.runs < MAX_RUNS) {
+            state.currentBatch = STUDIO_CATALOG[state.subject].dirs[state.dir].batch;
+            const matchIdx = state.currentBatch.findIndex((b) => b.ratio === state.ratio);
+            state.activeIndex = matchIdx >= 0 ? matchIdx : 0;
+            applyPreview(false);
+          }
         });
       });
 
       document.querySelectorAll('[data-dir]').forEach((btn) => {
         btn.addEventListener('click', () => {
-          document.querySelectorAll('[data-dir]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
           state.dir = btn.dataset.dir;
-          state.activeIndex = 0;
-          applyCampaign(true);
+          dirStateEl.textContent = STUDIO_CATALOG[state.subject].dirs[state.dir].label;
+          syncPillGroup('[data-dir]', 'dir', state.dir);
+          if (state.runs < MAX_RUNS) {
+            state.currentBatch = STUDIO_CATALOG[state.subject].dirs[state.dir].batch;
+            const matchIdx = state.currentBatch.findIndex((b) => b.ratio === state.ratio);
+            state.activeIndex = matchIdx >= 0 ? matchIdx : 0;
+            applyPreview(false);
+          }
         });
       });
 
       document.querySelectorAll('[data-ratio]').forEach((btn) => {
         btn.addEventListener('click', () => {
-          document.querySelectorAll('[data-ratio]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
           state.ratio = btn.dataset.ratio;
-          state.ratioLabel = btn.dataset.ratioLabel || btn.dataset.ratio;
-          applyCampaign(true);
+          state.ratioLabel = btn.dataset.label;
+          ratioStateEl.textContent = state.ratioLabel;
+          syncPillGroup('[data-ratio]', 'ratio', state.ratio);
+          const matchIdx = state.currentBatch.findIndex((b) => b.ratio === state.ratio);
+          if (matchIdx >= 0) state.activeIndex = matchIdx;
+          applyPreview(false);
         });
       });
 
-      genRunBtn.addEventListener('click', () => {
-        const items = CAMPAIGNS[state.subject].dirs[state.dir].items;
-        state.activeIndex = (state.activeIndex + 1) % items.length;
-        applyCampaign(true);
-      });
+      genRunBtn.addEventListener('click', runBatchGeneration);
+      syncQuotaUI();
+      applyPreview(false);
 
-      genFrame.addEventListener('click', () => {
-        const items = CAMPAIGNS[state.subject].dirs[state.dir].items;
-        state.activeIndex = (state.activeIndex + 1) % items.length;
-        applyCampaign(true);
-      });
-
-      applyCampaign(false);
-
-      // 6. Interactive 3D Pointer Tilt & Specular Glare (Desktop fine pointer)
-      const finePointer = window.matchMedia('(pointer: fine)').matches;
-      if (finePointer && !reducedMotion) {
-        const genStage = $('#gen-stage');
-        const genFrame3d = $('#gen-frame-3d');
-        if (genStage && genFrame3d) {
-          genStage.addEventListener('pointermove', (e) => {
-            const rect = genStage.getBoundingClientRect();
-            const px = (e.clientX - rect.left) / rect.width;
-            const py = (e.clientY - rect.top) / rect.height;
-            const rotY = ((px - 0.5) * 10).toFixed(2);
-            const rotX = ((0.5 - py) * 8).toFixed(2);
-            genFrame3d.dataset.hovering = 'true';
-            genFrame3d.style.transform = 'perspective(1200px) rotateX(' + rotX + 'deg) rotateY(' + rotY + 'deg) scale(1.015)';
-            genStage.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
-            genStage.style.setProperty('--my', (py * 100).toFixed(1) + '%');
-            genFrame.style.setProperty('--gx', (px * 100).toFixed(1) + '%');
-            genFrame.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
-          });
-          genStage.addEventListener('pointerleave', () => {
-            genFrame3d.dataset.hovering = 'false';
-            genFrame3d.style.transform = 'perspective(1200px) rotateX(0deg) rotateY(0deg) scale(1)';
-          });
-        }
-
-        document.querySelectorAll('.tilt-card').forEach((card) => {
-          card.addEventListener('pointermove', (e) => {
-            const rect = card.getBoundingClientRect();
-            const px = (e.clientX - rect.left) / rect.width;
-            const py = (e.clientY - rect.top) / rect.height;
-            const rotY = ((px - 0.5) * 7.5).toFixed(2);
-            const rotX = ((0.5 - py) * 6.5).toFixed(2);
-            card.dataset.hovering = 'true';
-            card.style.transform = 'perspective(1200px) rotateX(' + rotX + 'deg) rotateY(' + rotY + 'deg) scale(1.012)';
-            card.style.setProperty('--gx', (px * 100).toFixed(1) + '%');
-            card.style.setProperty('--gy', (py * 100).toFixed(1) + '%');
-          });
-          card.addEventListener('pointerleave', () => {
-            card.dataset.hovering = 'false';
-            card.style.transform = 'perspective(1200px) rotateX(0deg) rotateY(0deg) scale(1)';
-          });
-        });
-
-        document.querySelectorAll('.spotlight-card').forEach((card) => {
-          card.addEventListener('pointermove', (e) => {
-            const rect = card.getBoundingClientRect();
-            const px = ((e.clientX - rect.left) / rect.width) * 100;
-            const py = ((e.clientY - rect.top) / rect.height) * 100;
-            card.style.setProperty('--gx', px.toFixed(1) + '%');
-            card.style.setProperty('--gy', py.toFixed(1) + '%');
-          });
-        });
-      }
-
-      // 7. Scroll reveals & animated section divider lines
+      // 6. Scroll reveals & hairline section borders
       const revealEls = document.querySelectorAll('[data-reveal]');
       const borderedSections = document.querySelectorAll('.section-bordered');
       if ('IntersectionObserver' in window && !reducedMotion) {
@@ -908,7 +1011,7 @@
               }
             });
           },
-          { threshold: 0.08, rootMargin: '0px 0px -36px 0px' }
+          { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
         );
         revealEls.forEach((el) => io.observe(el));
 
@@ -929,7 +1032,7 @@
         borderedSections.forEach((sec) => sec.classList.add('line-visible'));
       }
 
-      // 8. Static mailto brief composer & clipboard copy
+      // 7. Static mailto brief composer & clipboard copy
       const form = $('#brief');
       const status = $('#status');
       const mail = 'hello@synoramodels.com';
@@ -967,6 +1070,235 @@
         }
       });
     })();
+  </script>
+
+  <script type="module">
+    const stage = document.getElementById('emblem-stage');
+    const canvas = document.getElementById('synora-3d-canvas');
+    const fallbackInner = document.getElementById('emblem-fallback-inner');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const state3d = {
+      ready: false,
+      mode: 'pending',
+      scrollProgress: 0,
+      rotY: 0,
+      rotX: 0
+    };
+    window.__synora3d = state3d;
+
+    const getScrollProgress = () => {
+      const rect = stage.getBoundingClientRect();
+      const vh = window.innerHeight || 800;
+      const total = vh + rect.height;
+      const raw = (vh - rect.top) / Math.max(1, total);
+      return Math.min(1, Math.max(0, raw));
+    };
+
+    const initFallback = () => {
+      stage.classList.add('use-fallback');
+      state3d.mode = 'css-fallback';
+      state3d.ready = true;
+      const updateFallback = () => {
+        const p = getScrollProgress();
+        state3d.scrollProgress = p;
+        const ry = (p - 0.5) * 360;
+        const rx = (p - 0.5) * 18;
+        state3d.rotY = (ry * Math.PI) / 180;
+        state3d.rotX = (rx * Math.PI) / 180;
+        if (!reducedMotion && fallbackInner) {
+          fallbackInner.style.transform = 'rotateY(' + ry.toFixed(1) + 'deg) rotateX(' + rx.toFixed(1) + 'deg)';
+        }
+      };
+      window.addEventListener('scroll', updateFallback, { passive: true });
+      updateFallback();
+    };
+
+    try {
+      const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js');
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.25;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100);
+      camera.position.set(0, 0, 11.5);
+
+      // Procedural high-contrast studio chrome environment (zero external HDR assets)
+      const pmrem = new THREE.PMREMGenerator(renderer);
+      const envScene = new THREE.Scene();
+      envScene.background = new THREE.Color(0x000000);
+
+      const addStrip = (w, h, x, y, z, rx, ry, color) => {
+        const m = new THREE.Mesh(
+          new THREE.PlaneGeometry(w, h),
+          new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide })
+        );
+        m.position.set(x, y, z);
+        m.rotation.set(rx, ry, 0);
+        envScene.add(m);
+      };
+      addStrip(16, 4.5, 0, 7, 5, Math.PI * 0.32, 0, 0xffffff);
+      addStrip(5.5, 16, -7, 1.5, 5.5, 0, Math.PI * 0.34, 0xf2f5fa);
+      addStrip(4.5, 14, 7.5, -1, 5.5, 0, -Math.PI * 0.36, 0xffffff);
+      addStrip(14, 3.5, 0, -7, 4.5, -Math.PI * 0.32, 0, 0xb8c2d0);
+      addStrip(9, 9, 2.5, 3, 8.5, 0, -0.25, 0xdce3ee);
+      addStrip(8, 8, -3, -2, -9, 0, 0, 0xd5dce6);
+
+      const envRT = pmrem.fromScene(envScene, 0.03);
+      scene.environment = envRT.texture;
+      pmrem.dispose();
+
+      // Exact Synora emblem geometry from vector master (841.89 x 841.89 viewBox)
+      const CX = 420.945;
+      const CY = 420.945;
+      const S = 0.0086;
+      const vx = (x) => (x - CX) * S;
+      const vy = (y) => (CY - y) * S;
+
+      // Shape 1: 4-point star
+      const star = new THREE.Shape();
+      star.moveTo(vx(515.949), vy(305.980));
+      star.bezierCurveTo(vx(487.793), vy(305.250), vx(465.074), vy(282.719), vx(464.105), vy(254.570));
+      star.lineTo(vx(458.301), vy(85.840));
+      star.lineTo(vx(452.496), vy(254.566));
+      star.bezierCurveTo(vx(451.527), vy(282.715), vx(428.813), vy(305.246), vx(400.652), vy(305.980));
+      star.lineTo(vx(253.277), vy(309.816));
+      star.lineTo(vx(398.883), vy(310.496));
+      star.bezierCurveTo(vx(427.855), vy(310.633), vx(451.406), vy(333.902), vx(451.891), vy(362.871));
+      star.lineTo(vx(458.301), vy(746.578));
+      star.lineTo(vx(464.715), vy(362.871));
+      star.bezierCurveTo(vx(465.199), vy(333.902), vx(488.750), vy(310.637), vx(517.723), vy(310.500));
+      star.lineTo(vx(663.328), vy(309.820));
+      star.closePath();
+
+      // Shape 2: S-ribbon
+      const ribbon = new THREE.Shape();
+      ribbon.moveTo(vx(458.563), vy(166.855));
+      ribbon.lineTo(vx(141.844), vy(268.191));
+      ribbon.bezierCurveTo(vx(35.809), vy(302.117), vx(42.285), vy(391.363), vx(152.859), vy(420.055));
+      ribbon.lineTo(vx(516.133), vy(514.301));
+      ribbon.bezierCurveTo(vx(599.512), vy(535.934), vx(628.938), vy(595.754), vx(577.699), vy(639.461));
+      ribbon.lineTo(vx(459.000), vy(746.574));
+      ribbon.lineTo(vx(680.855), vy(624.355));
+      ribbon.bezierCurveTo(vx(767.371), vy(585.418), vx(752.383), vy(507.492), vx(653.188), vy(480.461));
+      ribbon.lineTo(vx(318.391), vy(389.234));
+      ribbon.bezierCurveTo(vx(220.270), vy(362.496), vx(204.262), vy(285.742), vx(288.586), vy(246.320));
+      ribbon.closePath();
+
+      const chromeMat = new THREE.MeshPhysicalMaterial({
+        color: 0xf5f7fb,
+        metalness: 0.94,
+        roughness: 0.16,
+        clearcoat: 1.0,
+        clearcoatRoughness: 0.06,
+        envMapIntensity: 2.1
+      });
+
+      const ribbonGeo = new THREE.ExtrudeGeometry(ribbon, {
+        depth: 0.34,
+        bevelEnabled: true,
+        bevelThickness: 0.11,
+        bevelSize: 0.08,
+        bevelSegments: 5,
+        curveSegments: 36
+      });
+      ribbonGeo.translate(0, 0, -0.17);
+
+      const starGeo = new THREE.ExtrudeGeometry(star, {
+        depth: 0.22,
+        bevelEnabled: true,
+        bevelThickness: 0.08,
+        bevelSize: 0.05,
+        bevelSegments: 4,
+        curveSegments: 28
+      });
+      starGeo.translate(0, 0, -0.11);
+
+      const group = new THREE.Group();
+      const ribbonMesh = new THREE.Mesh(ribbonGeo, chromeMat);
+      const starMesh = new THREE.Mesh(starGeo, chromeMat);
+      starMesh.position.z = 0.04;
+      group.add(ribbonMesh, starMesh);
+      scene.add(group);
+
+      const keyLight = new THREE.DirectionalLight(0xffffff, 2.2);
+      keyLight.position.set(5, 7, 8);
+      scene.add(keyLight);
+
+      const rimLight = new THREE.DirectionalLight(0xcbd5e1, 1.6);
+      rimLight.position.set(-7, -3, -5);
+      scene.add(rimLight);
+
+      const hemiLight = new THREE.HemisphereLight(0xffffff, 0x2a303c, 0.95);
+      scene.add(hemiLight);
+
+      const resize = () => {
+        const w = stage.clientWidth || 400;
+        const h = stage.clientHeight || 400;
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      };
+      resize();
+      window.addEventListener('resize', resize, { passive: true });
+
+      let pointerX = 0;
+      let pointerY = 0;
+      stage.addEventListener('pointermove', (e) => {
+        const r = stage.getBoundingClientRect();
+        pointerX = ((e.clientX - r.left) / Math.max(1, r.width) - 0.5) * 2;
+        pointerY = ((e.clientY - r.top) / Math.max(1, r.height) - 0.5) * 2;
+      });
+      stage.addEventListener('pointerleave', () => {
+        pointerX = 0;
+        pointerY = 0;
+      });
+
+      let inView = true;
+      if ('IntersectionObserver' in window) {
+        const visIo = new IntersectionObserver(
+          (entries) => {
+            inView = entries[0] ? entries[0].isIntersecting : true;
+          },
+          { rootMargin: '120px 0px' }
+        );
+        visIo.observe(stage);
+      }
+
+      let curRotY = 0;
+      let curRotX = 0;
+      let idleAngle = 0;
+      state3d.mode = 'webgl-three';
+      state3d.ready = true;
+
+      const animate = () => {
+        requestAnimationFrame(animate);
+        if (!inView) return;
+
+        const p = getScrollProgress();
+        state3d.scrollProgress = p;
+        if (!reducedMotion) {
+          idleAngle += 0.0035;
+        }
+        const targetY = p * Math.PI * 2.25 + pointerX * 0.45 + idleAngle;
+        const targetX = (p - 0.5) * 0.42 - pointerY * 0.28;
+
+        curRotY += (targetY - curRotY) * 0.1;
+        curRotX += (targetX - curRotX) * 0.1;
+
+        group.rotation.y = curRotY;
+        group.rotation.x = curRotX;
+        state3d.rotY = curRotY;
+        state3d.rotX = curRotX;
+
+        renderer.render(scene, camera);
+      };
+      animate();
+    } catch {
+      initFallback();
+    }
   </script>
 </body>
 </html>
