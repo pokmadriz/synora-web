@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="https://synoramodels.com/assets/img/hero-celia.jpg">
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -616,24 +616,24 @@
           initPos: () => (window.innerWidth <= 640 ? 50 : 64)
         },
         audio: {
-          before: 'assets/img/antes-audio.jpg?v=7',
-          after: 'assets/img/trabajo-audio.jpg?v=7',
+          before: 'assets/img/antes-audio.jpg?v=8',
+          after: 'assets/img/campana-audio.jpg?v=8',
           beforeAlt: 'Foto base original de auricular antes de la dirección de Synora',
           afterAlt: 'Campaña final de tecnología y audio creada con IA por Synora',
           pos: '50% 50%',
           kicker: 'Campaña · Audio',
-          title: 'SONIC 02',
-          sub: 'Producto y sonido · Iluminación de estudio',
+          title: 'STUDIO 02',
+          sub: 'Precisión acústica',
           initPos: () => 50
         },
         fragancia: {
-          before: 'assets/img/antes-fragancia.jpg?v=7',
-          after: 'assets/img/trabajo-fragancia.jpg?v=7',
+          before: 'assets/img/antes-fragancia.jpg?v=8',
+          after: 'assets/img/campana-fragancia.jpg?v=8',
           beforeAlt: 'Foto base original de fragancia antes de la dirección de Synora',
           afterAlt: 'Campaña final de fragancia creada con IA por Synora',
           pos: '50% 50%',
           kicker: 'Campaña · Fragancia',
-          title: 'AMBRE 03',
+          title: 'NOIR 03',
           sub: 'Lanzamiento · Escena arquitectónica',
           initPos: () => 50
         }
@@ -740,7 +740,6 @@
           });
           baStage.classList.add('is-switching');
           baStage.dataset.case = key;
-          baStage.classList.toggle('is-portrait', key !== 'cosmetica');
           setTimeout(() => {
             baBeforeImg.src = item.before;
             baBeforeImg.alt = item.beforeAlt;
