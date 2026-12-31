@@ -219,9 +219,14 @@
           <button class="ba-tab" type="button" role="tab" aria-selected="false" data-ba="fragancia">Fragancia</button>
         </div>
 
-        <div class="ba-stage" id="ba-stage" data-case="cosmetica" style="--pos: 50%">
+        <div class="ba-stage" id="ba-stage" data-case="cosmetica" style="--pos: 64%">
           <div class="ba-layer ba-after">
-            <img id="ba-after-img" src="assets/img/trabajo-cosmetica.jpg" alt="Campaña final de cosmética creada con IA por Synora" draggable="false">
+            <img id="ba-after-img" src="assets/img/campana-cosmetica.jpg" alt="Campaña final de cosmética creada con IA por Synora" draggable="false">
+            <div class="ba-editorial" id="ba-editorial" aria-hidden="true">
+              <span class="ba-ed-kicker" id="ba-ed-kicker">Campaña · Cosmética</span>
+              <strong class="ba-ed-title" id="ba-ed-title">ESSENCE 01</strong>
+              <span class="ba-ed-sub" id="ba-ed-sub">Dirección de arte · Serie editorial</span>
+            </div>
           </div>
           <div class="ba-layer ba-before" id="ba-before-layer">
             <img id="ba-before-img" src="assets/img/antes-cosmetica.jpg" alt="Foto base original de producto de cosmética antes de la dirección de Synora" draggable="false">
@@ -238,7 +243,7 @@
             aria-label="Comparador deslizable antes y después"
             aria-valuemin="0"
             aria-valuemax="100"
-            aria-valuenow="50"
+            aria-valuenow="64"
           >
             <span class="ba-line" aria-hidden="true"></span>
             <span class="ba-handle" aria-hidden="true">
@@ -294,13 +299,7 @@
         <p>Proyectos activos bajo dirección creativa de Álvaro Martín.</p>
       </div>
       <div class="partners-grid">
-        <article class="partner brand-showcase" data-reveal data-frames="assets/img/marca-outtlaw-1.jpg,assets/img/marca-outtlaw-2.jpg,assets/img/marca-outtlaw-3.jpg">
-          <div class="partner-bg" aria-hidden="true">
-            <img class="partner-bg-img is-active" loading="lazy" src="assets/img/marca-outtlaw-1.jpg" alt="">
-            <img class="partner-bg-img" loading="lazy" src="assets/img/marca-outtlaw-2.jpg" alt="">
-            <img class="partner-bg-img" loading="lazy" src="assets/img/marca-outtlaw-3.jpg" alt="">
-            <span class="partner-veil"></span>
-          </div>
+        <article class="partner spotlight-card" data-reveal>
           <div class="partner-mark">
             <img loading="lazy" src="assets/img/logo-outtlaw.png" alt="Logotipo de OUTTLAW">
           </div>
@@ -309,12 +308,7 @@
             <span>Moda · Dirección creativa y campañas</span>
           </div>
         </article>
-        <article class="partner brand-showcase" data-reveal style="--d: 80ms" data-frames="assets/img/marca-madcine-1.jpg,assets/img/marca-madcine-2.jpg">
-          <div class="partner-bg" aria-hidden="true">
-            <img class="partner-bg-img is-active" loading="lazy" src="assets/img/marca-madcine-1.jpg" alt="">
-            <img class="partner-bg-img" loading="lazy" src="assets/img/marca-madcine-2.jpg" alt="">
-            <span class="partner-veil"></span>
-          </div>
+        <article class="partner spotlight-card" data-reveal style="--d: 90ms">
           <div class="partner-mark">
             <img loading="lazy" src="assets/img/logo-madcine.png" alt="Logotipo de MadCine Plus">
           </div>
@@ -612,34 +606,49 @@
       const BA_CASES = {
         cosmetica: {
           before: 'assets/img/antes-cosmetica.jpg',
-          after: 'assets/img/trabajo-cosmetica.jpg',
+          after: 'assets/img/campana-cosmetica.jpg',
           beforeAlt: 'Foto base original de producto de cosmética antes de la dirección de Synora',
           afterAlt: 'Campaña final de cosmética creada con IA por Synora',
-          pos: '50% 50%'
+          pos: '50% 50%',
+          kicker: 'Campaña · Cosmética',
+          title: 'ESSENCE 01',
+          sub: 'Dirección de arte · Serie editorial',
+          initPos: () => (window.innerWidth <= 640 ? 50 : 64)
         },
         audio: {
           before: 'assets/img/antes-audio.jpg',
           after: 'assets/img/trabajo-audio.jpg',
           beforeAlt: 'Foto base original de auricular antes de la dirección de Synora',
           afterAlt: 'Campaña final de tecnología y audio creada con IA por Synora',
-          pos: '50% 50%'
+          pos: '50% 50%',
+          kicker: 'Campaña · Audio',
+          title: 'SONIC 02',
+          sub: 'Producto y sonido · Iluminación de estudio',
+          initPos: () => 50
         },
         fragancia: {
           before: 'assets/img/antes-fragancia.jpg',
           after: 'assets/img/trabajo-fragancia.jpg',
           beforeAlt: 'Foto base original de fragancia antes de la dirección de Synora',
           afterAlt: 'Campaña final de fragancia creada con IA por Synora',
-          pos: '50% 42%'
+          pos: '50% 44%',
+          kicker: 'Campaña · Fragancia',
+          title: 'AMBRE 03',
+          sub: 'Lanzamiento · Escena arquitectónica',
+          initPos: () => 50
         }
       };
 
       const baStage = $('#ba-stage');
       const baBeforeImg = $('#ba-before-img');
       const baAfterImg = $('#ba-after-img');
+      const baEdKicker = $('#ba-ed-kicker');
+      const baEdTitle = $('#ba-ed-title');
+      const baEdSub = $('#ba-ed-sub');
       const baDivider = $('#ba-divider');
       const baTabs = Array.from(document.querySelectorAll('.ba-tab'));
 
-      let baPercent = 50;
+      let baPercent = BA_CASES.cosmetica.initPos();
       let baDragging = false;
       let baUserInteracted = false;
       let baHintRaf = null;
@@ -651,6 +660,8 @@
         baStage.style.setProperty('--pos', clamped.toFixed(2) + '%');
         baDivider.setAttribute('aria-valuenow', String(Math.round(clamped)));
       };
+
+      setBaPosition(baPercent, false);
 
       const cancelHint = () => {
         baUserInteracted = true;
@@ -732,11 +743,14 @@
           setTimeout(() => {
             baBeforeImg.src = item.before;
             baBeforeImg.alt = item.beforeAlt;
-            baBeforeImg.style.objectPosition = item.pos;
+            baBeforeImg.style.objectPosition = window.innerWidth <= 640 && key === 'cosmetica' ? '74% 50%' : item.pos;
             baAfterImg.src = item.after;
             baAfterImg.alt = item.afterAlt;
-            baAfterImg.style.objectPosition = item.pos;
-            setBaPosition(50, false);
+            baAfterImg.style.objectPosition = window.innerWidth <= 640 && key === 'cosmetica' ? '74% 50%' : item.pos;
+            if (baEdKicker) baEdKicker.textContent = item.kicker;
+            if (baEdTitle) baEdTitle.textContent = item.title;
+            if (baEdSub) baEdSub.textContent = item.sub;
+            setBaPosition(item.initPos(), false);
             baStage.classList.remove('is-switching');
           }, 130);
         });
@@ -754,13 +768,13 @@
               const tick = (now) => {
                 if (baUserInteracted) return;
                 const t = Math.min(1, (now - start) / duration);
-                // Smooth sine nudge: 50 -> 61 -> 41 -> 50
+                const basePos = BA_CASES[baStage.dataset.case || 'cosmetica'].initPos();
                 const offset = Math.sin(t * Math.PI * 2) * (1 - t * 0.25) * 11;
-                setBaPosition(50 + offset, false);
+                setBaPosition(basePos + offset, false);
                 if (t < 1) {
                   baHintRaf = requestAnimationFrame(tick);
                 } else {
-                  setBaPosition(50, false);
+                  setBaPosition(basePos, false);
                   baHintRaf = null;
                 }
               };
@@ -772,53 +786,13 @@
         hintIo.observe(baStage);
       }
 
-      // 5. Real-photography showcase cards for Brands (OUTTLAW & MadCine Plus)
-      const isTouchLike = !window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-      document.querySelectorAll('.brand-showcase').forEach((card) => {
-        const imgs = Array.from(card.querySelectorAll('.partner-bg-img'));
-        if (imgs.length <= 1) return;
-        let idx = 0;
-        let timer = null;
-
-        const nextFrame = () => {
-          imgs[idx].classList.remove('is-active');
-          idx = (idx + 1) % imgs.length;
-          imgs[idx].classList.add('is-active');
-        };
-
-        const startCycle = (ms) => {
-          if (reducedMotion || timer) return;
-          timer = setInterval(nextFrame, ms);
-        };
-
-        const stopCycle = () => {
-          if (!timer) return;
-          clearInterval(timer);
-          timer = null;
-        };
-
-        if (!isTouchLike) {
-          card.addEventListener('mouseenter', () => {
-            nextFrame();
-            startCycle(2200);
-          });
-          card.addEventListener('mouseleave', stopCycle);
-        } else if ('IntersectionObserver' in window) {
-          const cardIo = new IntersectionObserver(
-            (entries) => {
-              entries.forEach((entry) => {
-                card.classList.toggle('is-inview', entry.isIntersecting);
-                if (entry.isIntersecting) {
-                  startCycle(3000);
-                } else {
-                  stopCycle();
-                }
-              });
-            },
-            { threshold: 0.25 }
-          );
-          cardIo.observe(card);
-        }
+      // 5. Subtle spotlight pointer tracking on Brand cards (OUTTLAW & MadCine Plus)
+      document.querySelectorAll('.spotlight-card').forEach((card) => {
+        card.addEventListener('pointermove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+        });
       });
 
       // 6. Calm, progressive scroll reveals & hairline section borders
@@ -829,12 +803,17 @@
           (entries) => {
             entries.forEach((entry) => {
               if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                io.unobserve(entry.target);
+                const target = entry.target;
+                io.unobserve(target);
+                requestAnimationFrame(() => {
+                  requestAnimationFrame(() => {
+                    target.classList.add('is-visible');
+                  });
+                });
               }
             });
           },
-          { threshold: 0.05, rootMargin: '0px 0px -40px 0px' }
+          { threshold: 0.01, rootMargin: '0px 0px -8% 0px' }
         );
         revealEls.forEach((el) => io.observe(el));
 
