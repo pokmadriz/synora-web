@@ -20,7 +20,7 @@
   <meta name="twitter:image" content="https://synoramodels.com/assets/img/hero-celia.jpg">
   <meta name="theme-color" content="#000000">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -112,7 +112,7 @@
           <span class="menu-title">Marcas</span>
           <span class="menu-note">OUTTLAW · MadCine</span>
         </a>
-        <a class="menu-link" href="#servicios" style="--md: 210ms" data-preview="assets/img/trabajo-audio.jpg" data-caption="Servicios · Producto y digital">
+        <a class="menu-link" href="#servicios" style="--md: 210ms" data-preview="assets/img/trabajo-audio.jpg?v=7" data-caption="Servicios · Producto y digital">
           <span class="menu-num">04</span>
           <span class="menu-title">Servicios</span>
           <span class="menu-note">Qué producimos</span>
@@ -221,7 +221,7 @@
 
         <div class="ba-stage" id="ba-stage" data-case="cosmetica" style="--pos: 64%">
           <div class="ba-layer ba-after">
-            <img id="ba-after-img" src="assets/img/campana-cosmetica.jpg" alt="Campaña final de cosmética creada con IA por Synora" draggable="false">
+            <img id="ba-after-img" src="assets/img/campana-cosmetica.jpg?v=7" alt="Campaña final de cosmética creada con IA por Synora" draggable="false">
             <div class="ba-editorial" id="ba-editorial" aria-hidden="true">
               <span class="ba-ed-kicker" id="ba-ed-kicker">Campaña · Cosmética</span>
               <strong class="ba-ed-title" id="ba-ed-title">ESSENCE 01</strong>
@@ -229,7 +229,7 @@
             </div>
           </div>
           <div class="ba-layer ba-before" id="ba-before-layer">
-            <img id="ba-before-img" src="assets/img/antes-cosmetica.jpg" alt="Foto base original de producto de cosmética antes de la dirección de Synora" draggable="false">
+            <img id="ba-before-img" src="assets/img/antes-cosmetica.jpg?v=7" alt="Foto base original de producto de cosmética antes de la dirección de Synora" draggable="false">
           </div>
 
           <span class="ba-badge ba-badge-left">Foto base</span>
@@ -268,7 +268,7 @@
           <img loading="lazy" src="assets/img/trabajo-sastreria.jpg" alt="Escena editorial de sastrería con Mattia Ricci, modelo ficticio generado con IA">
         </figure>
         <figure class="pos-mid" data-reveal style="--d: 60ms">
-          <img loading="lazy" src="assets/img/trabajo-audio.jpg" alt="Bodegón macro de auricular negro mate y cromo generado con IA">
+          <img loading="lazy" src="assets/img/trabajo-audio.jpg?v=7" alt="Bodegón macro de auricular negro mate y cromo generado con IA">
         </figure>
         <figure data-reveal style="--d: 110ms">
           <img loading="lazy" src="assets/img/trabajo-reloj.jpg" alt="Reloj minimalista sobre piedra oscura generado con IA">
@@ -280,7 +280,7 @@
           <img loading="lazy" src="assets/img/trabajo-celia.jpg" alt="Retrato editorial de Celia Bianchi, modelo ficticia generada con IA">
         </figure>
         <figure data-reveal>
-          <img loading="lazy" src="assets/img/trabajo-fragancia.jpg" alt="Campaña de lanzamiento de fragancia con frasco monumental creado con IA">
+          <img loading="lazy" src="assets/img/trabajo-fragancia.jpg?v=7" alt="Campaña de lanzamiento de fragancia con frasco monumental creado con IA">
         </figure>
         <figure data-reveal style="--d: 60ms">
           <img loading="lazy" src="assets/img/trabajo-joyeria.jpg" alt="Campaña de joyería entre cristales con Valentina Mendoza, modelo ficticia generada con IA">
@@ -605,8 +605,8 @@
       // 4. Before / After Interactive Editorial Slider
       const BA_CASES = {
         cosmetica: {
-          before: 'assets/img/antes-cosmetica.jpg',
-          after: 'assets/img/campana-cosmetica.jpg',
+          before: 'assets/img/antes-cosmetica.jpg?v=7',
+          after: 'assets/img/campana-cosmetica.jpg?v=7',
           beforeAlt: 'Foto base original de producto de cosmética antes de la dirección de Synora',
           afterAlt: 'Campaña final de cosmética creada con IA por Synora',
           pos: '50% 50%',
@@ -616,8 +616,8 @@
           initPos: () => (window.innerWidth <= 640 ? 50 : 64)
         },
         audio: {
-          before: 'assets/img/antes-audio.jpg',
-          after: 'assets/img/trabajo-audio.jpg',
+          before: 'assets/img/antes-audio.jpg?v=7',
+          after: 'assets/img/trabajo-audio.jpg?v=7',
           beforeAlt: 'Foto base original de auricular antes de la dirección de Synora',
           afterAlt: 'Campaña final de tecnología y audio creada con IA por Synora',
           pos: '50% 50%',
@@ -627,11 +627,11 @@
           initPos: () => 50
         },
         fragancia: {
-          before: 'assets/img/antes-fragancia.jpg',
-          after: 'assets/img/trabajo-fragancia.jpg',
+          before: 'assets/img/antes-fragancia.jpg?v=7',
+          after: 'assets/img/trabajo-fragancia.jpg?v=7',
           beforeAlt: 'Foto base original de fragancia antes de la dirección de Synora',
           afterAlt: 'Campaña final de fragancia creada con IA por Synora',
-          pos: '50% 44%',
+          pos: '50% 50%',
           kicker: 'Campaña · Fragancia',
           title: 'AMBRE 03',
           sub: 'Lanzamiento · Escena arquitectónica',
@@ -740,6 +740,7 @@
           });
           baStage.classList.add('is-switching');
           baStage.dataset.case = key;
+          baStage.classList.toggle('is-portrait', key !== 'cosmetica');
           setTimeout(() => {
             baBeforeImg.src = item.before;
             baBeforeImg.alt = item.beforeAlt;

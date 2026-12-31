@@ -744,7 +744,10 @@ header.solid {
 }
 
 .ba-tabs {
-  display: inline-flex;
+  display: flex;
+  width: 100%;
+  max-width: var(--ba-width);
+  margin: 0 auto;
   flex-wrap: wrap;
   gap: 8px;
 }
@@ -773,11 +776,33 @@ header.solid {
   border-color: var(--white);
 }
 
+#estudio .head,
+#estudio .ba-shell {
+  width: 100%;
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ba-shell {
+  --ba-width: min(1180px, calc(76vh * 16 / 9));
+}
+.ba-shell:has(.ba-stage.is-portrait[data-case="audio"]) {
+  --ba-width: min(620px, calc(76vh * 4 / 5));
+}
+.ba-shell:has(.ba-stage.is-portrait[data-case="fragancia"]) {
+  --ba-width: min(540px, calc(76vh * 2 / 3));
+}
+
 .ba-stage {
   position: relative;
   width: 100%;
+  max-width: min(1180px, calc(76vh * 16 / 9));
+  margin: 0 auto;
+  height: auto;
+  max-height: none;
   aspect-ratio: 16 / 9;
-  max-height: 760px;
+  container-type: inline-size;
   background: var(--surface);
   border: 1px solid var(--line);
   overflow: hidden;
@@ -786,6 +811,16 @@ header.solid {
   touch-action: pan-y;
   cursor: ew-resize;
   transition: border-color 0.35s var(--ease);
+}
+
+.ba-stage.is-portrait {
+  aspect-ratio: 4 / 5;
+  max-width: min(620px, calc(76vh * 4 / 5));
+  margin: 0 auto;
+}
+.ba-stage.is-portrait[data-case="fragancia"] {
+  aspect-ratio: 2 / 3;
+  max-width: min(540px, calc(76vh * 2 / 3));
 }
 
 .ba-stage:hover,
@@ -802,7 +837,7 @@ header.solid {
 .ba-layer img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: 50% 50%;
   display: block;
   transition: opacity 0.22s var(--ease);
@@ -851,6 +886,30 @@ header.solid {
   letter-spacing: 0.02em;
   color: rgba(255, 255, 255, 0.68);
   text-shadow: 0 2px 18px rgba(0, 0, 0, 0.75);
+}
+
+.ba-stage.is-portrait .ba-editorial {
+  top: 15%;
+  left: 7%;
+  transform: none;
+  max-width: 86%;
+}
+.ba-stage.is-portrait .ba-ed-title {
+  font-size: clamp(30px, 11cqw, 66px);
+}
+@media (min-width: 641px) {
+  .ba-stage .ba-editorial {
+    left: 5%;
+  }
+  .ba-stage.is-portrait .ba-editorial {
+    left: 7%;
+  }
+  .ba-stage .ba-ed-title {
+    font-size: clamp(32px, 6.4cqw, 76px);
+  }
+  .ba-stage.is-portrait .ba-ed-title {
+    font-size: clamp(30px, 11cqw, 66px);
+  }
 }
 
 .ba-after {
@@ -1468,7 +1527,32 @@ footer {
 
   .ba-stage {
     aspect-ratio: 4 / 5;
-    max-height: 520px;
+    max-width: min(100%, 416px);
+    max-height: none;
+  }
+  .ba-stage[data-case="cosmetica"] .ba-layer img {
+    object-fit: cover;
+  }
+  .ba-stage.is-portrait {
+    aspect-ratio: 4 / 5;
+    max-width: min(620px, 100%);
+  }
+  .ba-stage.is-portrait[data-case="fragancia"] {
+    aspect-ratio: 2 / 3;
+    max-width: min(540px, 100%);
+  }
+  .ba-tabs {
+    max-width: 100%;
+    gap: 6px;
+  }
+  .ba-tab {
+    padding: 9px 14px;
+  }
+  .ba-stage.is-portrait .ba-editorial {
+    top: auto;
+    bottom: auto;
+    top: 13%;
+    left: 6%;
   }
 
   .ba-badge {
@@ -1535,6 +1619,12 @@ footer {
   .partner-mark img {
     max-width: 195px;
   }
+}
+
+/* Keep the audio campaign title below the headphone. */
+.ba-stage.is-portrait[data-case="audio"] .ba-editorial {
+  top: auto;
+  bottom: 8%;
 }
 
 @media (prefers-reduced-motion: reduce) {
